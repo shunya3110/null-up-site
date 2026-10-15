@@ -47,7 +47,6 @@
 
     /* ==========================================================
        オープニング・ロゴアニメーション (Splash)
-       SVG要素のtransform互換性とブラウザ間の競合を完全解消
     ========================================================== */
     .loader {
       position: fixed;
@@ -121,7 +120,6 @@
       margin-top: 16px;
       overflow: visible;
     }
-    /* Safari/iOSでもSVG内の<path>にtransformが確実に効くように指定 */
     .splash-word path {
       transform-box: fill-box;
       transform-origin: center bottom;
@@ -201,7 +199,6 @@
 
     /* ==========================================================
        本編ヒーローテキスト＆ビジュアルのアニメーション
-       スプラッシュが閉じた瞬間（body.loaded付与時）に発火
     ========================================================== */
     .hero-title,
     .hero-sub,
@@ -658,14 +655,19 @@
       cursor: not-allowed;
     }
     .form-status {
-      margin-top: 1rem;
+      margin-top: 1.2rem;
       font-weight: 700;
       font-size: .95rem;
       display: none;
-      padding: 1rem 1.2rem;
+      padding: 1.1rem 1.3rem;
       border-radius: 10px;
       background: rgba(255, 255, 255, .16);
-      border: 1px solid rgba(255, 255, 255, .35);
+      border: 1.5px solid rgba(255, 255, 255, .45);
+      line-height: 1.5;
+    }
+    .form-status.error {
+      background: rgba(239, 68, 68, .22);
+      border-color: rgba(252, 165, 165, .6);
     }
 
     /* Footer */
@@ -1060,8 +1062,13 @@
         <p class="contact-lead" id="contact-lead"></p>
 
         <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
-          <input type="hidden" name="subject" value="【Null Up Webサイト】新しいお問い合わせ">
+          <!-- Web3Forms Access Key -->
+          <input type="hidden" name="access_key" value="f5ffadc8-9876-4fbd-bd59-ef235a521fe4">
+          <input type="hidden" name="subject" id="form-subject" value="【Null Up Webサイト】新しいお問い合わせ">
+          <input type="hidden" name="from_name" value="Null Up Web Contact">
+
+          <!-- 無料スパムボット対策（Honeypot）：人間には非表示、ボットが入力するとブロック -->
+          <input type="checkbox" name="botcheck" style="display:none !important;" tabindex="-1" autocomplete="off">
 
           <div class="form-grid-2">
             <div class="form-group">
@@ -1126,7 +1133,7 @@
           </div>
 
           <button class="submit-btn" type="submit" id="submit-btn" disabled>上記に同意して送信する</button>
-          <div class="form-status" id="form-status"></div>
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
         </form>
       </div>
     </div>
@@ -1962,7 +1969,8 @@
           lblAgree: "プライバシーポリシーに同意する",
           submitBtn: "上記に同意して送信する",
           sendingTxt: "送信中...",
-          successMsg: "お問い合わせを受け付けました。ご連絡ありがとうございます！"
+          successMsg: "お問い合わせを受け付けました。ご連絡ありがとうございます！担当者より折り返しご連絡いたします。",
+          errorMsg: "送信中にエラーが発生しました。通信環境をご確認の上、もう一度お試しください。"
         },
         en: {
           heroTitle: "FROM NULL<br>TO NEXT BUSINESS.",
@@ -2043,7 +2051,8 @@
           lblAgree: "I agree to the Privacy Policy",
           submitBtn: "Agree & Send Message",
           sendingTxt: "Sending...",
-          successMsg: "Thank you! Your inquiry has been received."
+          successMsg: "Thank you! Your inquiry has been received. We will get back to you shortly.",
+          errorMsg: "An error occurred while sending your message. Please try again."
         }
       }
     };
@@ -2055,6 +2064,7 @@
     let currentLang = "ja";
     let currentWorkIndex = 0;
     let loaderHidden = false;
+    const pageLoadTime = Date.now();
 
     function hideLoader() {
       if (loaderHidden) return;
@@ -2280,26 +2290,32 @@
       const form = $("contactForm");
       if (form) {
         form.addEventListener("submit", async (e) => {
-          const accessKey = form.querySelector('input[name="access_key"]').value;
+          e.preventDefault();
           const pack = getPack();
+          const st = $("form-status");
+          st.classList.remove("error");
+          st.style.display = "none";
 
-          if (!accessKey || accessKey === "YOUR_ACCESS_KEY_HERE") {
-            e.preventDefault();
-            const comp = $("f-company").value;
-            const name = $("f-name").value;
-            const email = $("f-email").value;
-            const phone = $("f-phone").value || "-";
-            const cat = $("f-category").value;
-            const msg = $("f-message").value;
-            const subject = encodeURIComponent(`[Null Up Inquiry] ${cat} (${comp} / ${name})`);
-            const body = encodeURIComponent(
-              `■ Company: ${comp}\n■ Name: ${name}\n■ Email: ${email}\n■ Phone: ${phone}\n■ Category: ${cat}\n\n[Message]\n${msg}\n\n*Agreed to Privacy Policy`
-            );
-            window.location.href = `mailto:shunya.s@null-up.com?subject=${subject}&body=${body}`;
+          // スパム対策1: ハニーポットチェック（ボットが隠しチェックボックスをONにした場合はサイレント破棄）
+          const botcheck = form.querySelector('input[name="botcheck"]');
+          if (botcheck && botcheck.checked) {
             return;
           }
 
-          e.preventDefault();
+          // スパム対策2: ページ表示から2秒未満の機械的な高速自動送信をブロック
+          if (Date.now() - pageLoadTime < 2000) {
+            return;
+          }
+
+          // 受信トレイで見分けやすいように件名を自動生成
+          const comp = $("f-company").value.trim();
+          const name = $("f-name").value.trim();
+          const cat = $("f-category").value;
+          const subjInput = $("form-subject");
+          if (subjInput) {
+            subjInput.value = `【Null Upお問い合わせ】${cat}（${comp} / ${name}様）`;
+          }
+
           submitBtn.disabled = true;
           submitBtn.textContent = pack.sendingTxt;
 
@@ -2307,17 +2323,23 @@
             const formData = new FormData(form);
             const res = await fetch("https://api.web3forms.com/submit", {
               method: "POST",
+              headers: { "Accept": "application/json" },
               body: formData
             });
-            if (res.ok) {
-              const st = $("form-status");
+            const data = await res.json();
+
+            if (res.ok && data.success) {
               st.style.display = "block";
               st.textContent = pack.successMsg;
               form.reset();
               agreeChk.checked = false;
+            } else {
+              throw new Error(data.message || "Submission failed");
             }
           } catch(err) {
-            alert("Error sending message. Please try again.");
+            st.classList.add("error");
+            st.style.display = "block";
+            st.textContent = pack.errorMsg;
           } finally {
             submitBtn.textContent = pack.submitBtn;
             submitBtn.disabled = !agreeChk.checked;
