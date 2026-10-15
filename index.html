@@ -3,176 +3,370 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Null Up.LLC</title>
+  <title>Null Up.LLC | Nullから、次の事業をつくる。</title>
 
-  <!-- ✅ Favicon = 水滴NUマーク（ブランドと同一デザイン） -->
+  <!-- Favicon = 決定版 水滴NUマーク (#3D3D95) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%27160%2098%2060%2060%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M%20214.164062%20131.757812%20C%20214.074219%20144.117188%20203.554688%20154.0625%20190.671875%20153.96875%20C%20177.789062%20153.871094%20167.425781%20143.773438%20167.515625%20131.410156%20C%20167.609375%20119.050781%20191.085938%2099.414062%20191.085938%2099.414062%20C%20191.085938%2099.414062%20214.257812%20119.394531%20214.164062%20131.757812%20Z%27%20fill%3D%27%233D3D95%27/%3E%3Cg%20transform%3D%27scale(0.98)%27%3E%3Cpath%20d%3D%27M%20194.867188%20145.46875%20L%20188.425781%20145.421875%20L%20176.042969%20129.269531%20C%20175.398438%20128.433594%20174.933594%20127.757812%20174.644531%20127.242188%20L%20174.550781%20127.242188%20C%20174.660156%20128.097656%20174.707031%20129.417969%20174.691406%20131.203125%20L%20174.585938%20145.320312%20L%20168.621094%20145.277344%20L%20168.804688%20120.453125%20L%20175.667969%20120.5%20L%20187.597656%20136.199219%20C%20188.390625%20137.242188%20188.875%20137.902344%20189.050781%20138.183594%20L%20189.148438%20138.183594%20C%20189.023938%20137.585938%20188.96875%20136.441406%20188.984375%20134.753906%20L%20189.089844%20120.601562%20L%20195.054688%20120.644531%20Z%27%20fill%3D%27%23ffffff%27/%3E%3Cpath%20d%3D%27M%20213.0625%20134.46875%20C%20213.0625%20141.792969%20209.015625%20145.457031%20200.925781%20145.457031%20C%20193.109375%20145.457031%20189.203125%20141.890625%20189.203125%20134.753906%20L%20189.203125%20120.464844%20L%20195.441406%20120.464844%20L%20195.441406%20134.785156%20C%20195.441406%20138.875%20197.355469%20140.921875%20201.1875%20140.921875%20C%20204.957031%20140.921875%20206.84375%20138.949219%20206.84375%20135.007812%20L%20206.84375%20120.464844%20L%20213.0625%20120.464844%20Z%27%20fill%3D%27%23ffffff%27/%3E%3C/g%3E%3C/svg%3E" />
   <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%27160%2098%2060%2060%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M%20214.164062%20131.757812%20C%20214.074219%20144.117188%20203.554688%20154.0625%20190.671875%20153.96875%20C%20177.789062%20153.871094%20167.425781%20143.773438%20167.515625%20131.410156%20C%20167.609375%20119.050781%20191.085938%2099.414062%20191.085938%2099.414062%20C%20191.085938%2099.414062%20214.257812%20119.394531%20214.164062%20131.757812%20Z%27%20fill%3D%27%233D3D95%27/%3E%3Cg%20transform%3D%27scale(0.98)%27%3E%3Cpath%20d%3D%27M%20194.867188%20145.46875%20L%20188.425781%20145.421875%20L%20176.042969%20129.269531%20C%20175.398438%20128.433594%20174.933594%20127.757812%20174.644531%20127.242188%20L%20174.550781%20127.242188%20C%20174.660156%20128.097656%20174.707031%20129.417969%20174.691406%20131.203125%20L%20174.585938%20145.320312%20L%20168.621094%20145.277344%20L%20168.804688%20120.453125%20L%20175.667969%20120.5%20L%20187.597656%20136.199219%20C%20188.390625%20137.242188%20188.875%20137.902344%20189.050781%20138.183594%20L%20189.148438%20138.183594%20C%20189.023938%20137.585938%20188.96875%20136.441406%20188.984375%20134.753906%20L%20189.089844%20120.601562%20L%20195.054688%20120.644531%20Z%27%20fill%3D%27%23ffffff%27/%3E%3Cpath%20d%3D%27M%20213.0625%20134.46875%20C%20213.0625%20141.792969%20209.015625%20145.457031%20200.925781%20145.457031%20C%20193.109375%20145.457031%20189.203125%20141.890625%20189.203125%20134.753906%20L%20189.203125%20120.464844%20L%20195.441406%20120.464844%20L%20195.441406%20134.785156%20C%20195.441406%20138.875%20197.355469%20140.921875%20201.1875%20140.921875%20C%20204.957031%20140.921875%20206.84375%20138.949219%20206.84375%20135.007812%20L%20206.84375%20120.464844%20L%20213.0625%20120.464844%20Z%27%20fill%3D%27%23ffffff%27/%3E%3C/g%3E%3C/svg%3E" />
 
-  <!-- ✅ Splash preload -->
-  <link rel="preload" as="image" href="null-up-wallpaper.jpg" media="(min-width: 901px)">
-  <link rel="preload" as="image" href="imagenull-up-wallpaper-mobile.jpg" media="(max-width: 900px)">
-
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;900&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
 
   <style>
-    :root{
-      --bg:#3D3D95;
-      --bg-soft:#4A4AB0;
-      --text:#fff;
-      --text-sub:#e5e7ff;
-      --border:rgba(255,255,255,.25);
-      --border-width:2px;
-
-      /* ✅ PC splash image */
-      --loader-bg: url("null-up-wallpaper.jpg");
-    }
-    /* ✅ Mobile splash image */
-    @media (max-width: 900px){
-      :root{ --loader-bg: url("imagenull-up-wallpaper-mobile.jpg"); }
+    :root {
+      --bg: #3D3D95;
+      --bg-soft: #4A4AB0;
+      --bg-dark: #2A2A70;
+      --text: #fff;
+      --text-sub: #e5e7ff;
+      --border: rgba(255, 255, 255, .25);
+      --border-width: 2px;
     }
 
-    *{ box-sizing:border-box; }
-    html,body{ height:100%; background:var(--bg); min-height:100svh; }
-    body{
-      margin:0;
-      background:var(--bg);
-      color:var(--text);
-      font-family:Inter,"Noto Sans JP",system-ui,sans-serif;
-      overflow-x:hidden;
-      -webkit-font-smoothing:antialiased;
-      -webkit-overflow-scrolling:touch;
+    * { box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      min-height: 100svh;
+      scroll-behavior: smooth;
     }
-    .u-caps{ text-transform:uppercase; letter-spacing:.05em; font-size:.75rem; font-weight:600; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, "Noto Sans JP", system-ui, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    .u-caps {
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      font-size: .75rem;
+      font-weight: 700;
+      opacity: .85;
+    }
 
-    /* Splash / Loader */
-    .loader{
-      position:fixed; inset:0;
-      z-index:9999;
-      background:var(--bg);
+    /* ==========================================================
+       オープニング・ロゴアニメーション (Splash)
+       SVG要素のtransform互換性とブラウザ間の競合を完全解消
+    ========================================================== */
+    .loader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: radial-gradient(circle at center, #4646AA 0%, #3D3D95 55%, #28286B 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
       transform: translateY(0);
-      transition: transform .85s cubic-bezier(.76,0,.24,1);
+      opacity: 1;
+      visibility: visible;
+      transition: transform .85s cubic-bezier(.82, 0, .18, 1), opacity .85s ease, visibility .85s;
+      cursor: pointer;
+      overflow: hidden;
+      will-change: transform, opacity;
     }
-    .loader::before{
-      content:"";
-      position:absolute; inset:0;
-      background-image: var(--loader-bg);
-      background-repeat:no-repeat;
-      background-size: contain;  /* ✅ 切れずに収める */
-      background-position: center;
-      background-color: var(--bg);
+    .loader.hide {
+      transform: translateY(-105%);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
     }
-    .loader.hide{
-      transform: translateY(-110%);
-      pointer-events:none;
+
+    .splash-stage {
+      position: relative;
+      width: 300px;
+      height: 260px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* 同心円リング＆波紋エフェクト */
+    .splash-ripple {
+      position: absolute;
+      top: 18px;
+      left: 50%;
+      width: 110px;
+      height: 110px;
+      margin-left: -55px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, .6);
+      opacity: 0;
+      transform: scale(.4);
+      animation: splashRipple 1.6s cubic-bezier(.16, 1, .3, 1) .15s forwards;
+      pointer-events: none;
+    }
+    .splash-ripple.r2 {
+      animation-delay: .38s;
+      border-width: 1.2px;
+    }
+
+    /* 水滴NUマークのポップアップ */
+    .splash-drop {
+      width: 96px;
+      height: 96px;
+      opacity: 0;
+      transform: translateY(22px) scale(.75);
+      transform-origin: center;
+      animation: splashDropIn .7s cubic-bezier(.34, 1.56, .64, 1) .08s forwards;
+      filter: drop-shadow(0 14px 28px rgba(0, 0, 0, .32));
+    }
+
+    /* 下部ワードマーク (Nu↑↑ Up) */
+    .splash-word {
+      width: 196px;
+      height: auto;
+      margin-top: 16px;
+      overflow: visible;
+    }
+    /* Safari/iOSでもSVG内の<path>にtransformが確実に効くように指定 */
+    .splash-word path {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+    }
+    .splash-word .sw-char {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: splashCharIn .55s cubic-bezier(.22, 1, .36, 1) .32s forwards;
+    }
+    .splash-word .sw-char-delay {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: splashCharIn .55s cubic-bezier(.22, 1, .36, 1) .42s forwards;
+    }
+    /* 2本の上向き矢印（↑↑）が下から突き抜けるアニメ */
+    .splash-word .sw-arrow1 {
+      opacity: 0;
+      transform: translateY(26px);
+      animation: splashArrowShoot .65s cubic-bezier(.34, 1.6, .64, 1) .5s forwards;
+    }
+    .splash-word .sw-arrow2 {
+      opacity: 0;
+      transform: translateY(26px);
+      animation: splashArrowShoot .65s cubic-bezier(.34, 1.6, .64, 1) .62s forwards;
+    }
+
+    /* サブタグライン */
+    .splash-tagline {
+      margin-top: 14px;
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      color: var(--text-sub);
+      opacity: 0;
+      transform: translateY(10px);
+      animation: splashCharIn .55s ease .68s forwards;
+    }
+
+    /* 下部プログレスライン */
+    .splash-bar-wrap {
+      width: 150px;
+      height: 2px;
+      background: rgba(255, 255, 255, .18);
+      border-radius: 99px;
+      margin-top: 16px;
+      overflow: hidden;
+    }
+    .splash-bar {
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      transform: translateX(-100%);
+      animation: splashBarFill 1.45s cubic-bezier(.65, 0, .35, 1) .1s forwards;
+    }
+
+    @keyframes splashDropIn {
+      0% { opacity: 0; transform: translateY(22px) scale(.75); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes splashRipple {
+      0% { opacity: .85; transform: scale(.45); }
+      100% { opacity: 0; transform: scale(2.4); }
+    }
+    @keyframes splashCharIn {
+      0% { opacity: 0; transform: translateY(14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes splashArrowShoot {
+      0% { opacity: 0; transform: translateY(26px) scaleY(.75); }
+      65% { opacity: 1; transform: translateY(-5px) scaleY(1.06); }
+      100% { opacity: 1; transform: translateY(0) scaleY(1); }
+    }
+    @keyframes splashBarFill {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(0%); }
+    }
+
+    /* ==========================================================
+       本編ヒーローテキスト＆ビジュアルのアニメーション
+       スプラッシュが閉じた瞬間（body.loaded付与時）に発火
+    ========================================================== */
+    .hero-title,
+    .hero-sub,
+    .hero-visual {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    body.loaded .hero-title {
+      animation: heroReveal .85s cubic-bezier(.22, 1, .36, 1) .1s forwards;
+    }
+    body.loaded .hero-sub {
+      animation: heroReveal .85s cubic-bezier(.22, 1, .36, 1) .24s forwards;
+    }
+    body.loaded .hero-visual {
+      animation: heroReveal .85s cubic-bezier(.22, 1, .36, 1) .36s forwards;
+    }
+    @keyframes heroReveal {
+      0% { opacity: 0; transform: translateY(24px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ヒーロー右側の軌道リングの緩やかな回転アニメーション */
+    .orbit-ring {
+      transform-origin: 160px 130px;
+      animation: orbitSpin 36s linear infinite;
+    }
+    .node-float-1 { animation: nodeFloat 4s ease-in-out infinite; }
+    .node-float-2 { animation: nodeFloat 4s ease-in-out 1s infinite; }
+    .node-float-3 { animation: nodeFloat 4s ease-in-out 2s infinite; }
+    .node-float-4 { animation: nodeFloat 4s ease-in-out 3s infinite; }
+    @keyframes orbitSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes nodeFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
     }
 
     /* Header */
-    header{ padding: 2vw 2vw 1vw; }
-    .header-top{
-      display:flex;
-      justify-content:space-between;
-      align-items:flex-start;
-      gap:1rem;
-      flex-wrap:wrap;
+    header { padding: 2vw 2vw 1.5vw; }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
     }
 
-    /* ✅ ブランド（ファビコンと同じSVGに戻す） */
-    .brand{
-      display:flex;
-      align-items:center;
-      gap:.7rem;
-      padding:.25rem .25rem;
-      user-select:none;
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .2rem 0;
+      user-select: none;
     }
-    .brand-mark{
-      width:34px;
-      height:34px;
-      display:inline-block;
-      flex:0 0 auto;
+    .brand-lockup {
+      height: 36px;
+      width: auto;
+      display: block;
     }
-    .brand-mark svg{ width:100%; height:100%; display:block; }
-    .brand-mark .logo-primary{ fill:#ffffff; }       /* 水滴の白 */
-    .brand-mark .logo-secondary{ fill:#3D3D95; }     /* 文字の濃紺 */
-
-    .brand-name{
-      font-weight:800;
-      opacity:.95;
-      letter-spacing:.01em;
-      font-size:1.05rem;
-      line-height:1;
-      white-space:nowrap;
+    .brand-badge {
+      font-size: .7rem;
+      font-weight: 600;
+      padding: .25rem .65rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .12);
+      border: 1px solid rgba(255, 255, 255, .28);
+      color: #fff;
+      margin-left: .25rem;
     }
 
-    .lang-switch{
-      display:inline-flex;
-      gap:.5rem;
-      padding:.25rem;
-      border:1px solid rgba(255,255,255,.25);
-      border-radius:999px;
-      background:rgba(255,255,255,.06);
+    .lang-switch {
+      display: inline-flex;
+      gap: .5rem;
+      padding: .25rem;
+      border: 1px solid rgba(255, 255, 255, .28);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .06);
       backdrop-filter: blur(6px);
     }
-    .lang-btn{
-      appearance:none;
-      border:0;
-      background:transparent;
-      color:#fff;
-      font:inherit;
-      font-size:.8rem;
-      font-weight:700;
-      padding:.45rem .8rem;
-      border-radius:999px;
-      cursor:pointer;
-      opacity:.8;
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: #fff;
+      font: inherit;
+      font-size: .8rem;
+      font-weight: 700;
+      padding: .45rem .8rem;
+      border-radius: 999px;
+      cursor: pointer;
+      opacity: .8;
     }
-    .lang-btn[aria-pressed="true"]{
-      background:rgba(255,255,255,.18);
-      opacity:1;
-    }
-    .lang-btn:focus-visible{
-      outline:2px solid rgba(255,255,255,.55);
-      outline-offset:2px;
+    .lang-btn[aria-pressed="true"] {
+      background: rgba(255, 255, 255, .24);
+      opacity: 1;
     }
 
-    .hero-title{
-      font-size:11vw;
-      line-height:.9;
-      font-weight:900;
-      letter-spacing:-.04em;
-      margin: 2.2rem 0 .75rem;
-      text-transform:uppercase;
-      word-break:keep-all;
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      align-items: center;
+      gap: 2rem;
+      margin: 1.8rem 0 .75rem;
+    }
+    .hero-title {
+      font-size: clamp(3.2rem, 8.8vw, 8.2rem);
+      line-height: .92;
+      font-weight: 900;
+      letter-spacing: -.04em;
+      margin: 0 0 1rem;
+      text-transform: uppercase;
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 1.4vw, 1.3rem);
+      font-weight: 700;
+      color: var(--text-sub);
+      margin: 0;
+      letter-spacing: .02em;
+      line-height: 1.5;
+    }
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-visual svg {
+      width: 100%;
+      max-width: 340px;
+      height: auto;
+      filter: drop-shadow(0 18px 36px rgba(0, 0, 0, .28));
     }
 
     /* Marquee */
-    .marquee-wrap{
-      overflow:hidden;
-      white-space:nowrap;
-      border-top:var(--border-width) solid var(--border);
-      border-bottom:var(--border-width) solid var(--border);
-      padding:1.35rem 0;
-      background:var(--bg-soft);
+    .marquee-wrap {
+      overflow: hidden;
+      white-space: nowrap;
+      border-top: var(--border-width) solid var(--border);
+      border-bottom: var(--border-width) solid var(--border);
+      padding: 1.2rem 0;
+      background: var(--bg-soft);
     }
-    .marquee-content{ display:inline-block; animation: marquee 20s linear infinite; }
-    .marquee-text{
-      font-size:4rem;
-      font-weight:900;
-      -webkit-text-stroke:1px #fff;
-      color:transparent;
-      margin-right:2rem;
+    .marquee-content {
+      display: inline-block;
+      animation: marquee 24s linear infinite;
     }
-    @keyframes marquee{
-      0%{ transform:translateX(0); }
-      100%{ transform:translateX(-50%); }
+    .marquee-text {
+      font-size: 3.4rem;
+      font-weight: 900;
+      -webkit-text-stroke: 1px #fff;
+      color: transparent;
+      margin-right: 2rem;
+    }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
     }
 
     /* Sections */
-    .grid-section{
-      display:grid;
-      grid-template-columns:18% 82%;
-      position:relative;
-      background:var(--bg);
+    .grid-section {
+      display: grid;
+      grid-template-columns: 18% 82%;
+      position: relative;
+      background: var(--bg);
       background-image:
         linear-gradient(
           to right,
@@ -181,256 +375,539 @@
           var(--border) calc(18% + (var(--border-width) / 2)),
           transparent calc(18% + (var(--border-width) / 2))
         );
-      background-repeat:no-repeat;
-      background-size:100% 100%;
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
     }
-    .grid-section::after{
-      content:"";
-      position:absolute; left:0; right:0; bottom:0;
-      border-bottom:var(--border-width) solid var(--border);
-      pointer-events:none;
+    .grid-section::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      border-bottom: var(--border-width) solid var(--border);
+      pointer-events: none;
     }
-    .grid-section + .grid-section::before{
-      content:"";
-      position:absolute; left:0; right:0; top:0;
-      border-top:var(--border-width) solid var(--border);
-      pointer-events:none;
+    .sticky-col {
+      padding: 2rem 2vw;
+      position: sticky;
+      top: 0;
+      height: fit-content;
+      align-self: start;
+      display: flex;
+      flex-direction: column;
+      gap: .75rem;
+      z-index: 1;
     }
-    .sticky-col{
-      padding:1.6rem 2vw;
-      position:sticky;
-      top:0;
-      height:fit-content;
-      align-self:start;
-      display:flex;
-      flex-direction:column;
-      gap:.75rem;
-      z-index:1;
-    }
-    .content-col{ padding:0; }
+    .content-col { padding: 0; }
 
-    /* Manifesto */
-    .big-lead{
-      margin:0;
-      padding:2.2rem 4rem;
-      display:flex;
-      flex-direction:column;
-      gap:1rem;
+    /* 01 Vision */
+    .big-lead {
+      margin: 0;
+      padding: 3rem 4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
     }
-    .big-lead .lead-head{
-      display:block;
-      font-size:clamp(2.1rem,3vw,3.2rem);
-      font-weight:900;
-      letter-spacing:-.02em;
-      line-height:1.15;
+    .big-lead .lead-head {
+      display: block;
+      font-size: clamp(1.9rem, 3vw, 3.1rem);
+      font-weight: 900;
+      letter-spacing: -.02em;
+      line-height: 1.25;
     }
-    .big-lead .lead-sub{
-      display:block;
-      font-size:clamp(1.1rem,1.6vw,1.6rem);
-      font-weight:700;
-      line-height:1.55;
-      color:var(--text-sub);
+    .big-lead .lead-sub {
+      display: block;
+      font-size: clamp(1.02rem, 1.35vw, 1.28rem);
+      font-weight: 500;
+      line-height: 1.8;
+      color: var(--text-sub);
+      max-width: 880px;
     }
 
-    /* Works */
-    .work-item{
-      border-bottom:1px solid rgba(255,255,255,.18);
-      padding:3rem 4rem;
-      transition:background .25s ease;
-      cursor:pointer;
-      user-select:none;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:1.5rem;
+    /* 02 Services */
+    .work-item {
+      border-bottom: 1px solid rgba(255, 255, 255, .18);
+      padding: 2.4rem 4rem;
+      transition: background .25s ease;
+      cursor: pointer;
+      user-select: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
     }
-    .work-item:last-child{ border-bottom:none; }
-    .work-item:hover{ background:rgba(255,255,255,.06); }
-    .work-title{ font-size:4vw; margin:0; font-weight:800; line-height:1; }
-    .work-cta{
-      display:inline-flex;
-      align-items:center;
-      gap:.5rem;
-      font-size:.95rem;
-      color:rgba(255,255,255,.85);
-      border:1px solid rgba(255,255,255,.20);
-      padding:.55rem .9rem;
-      border-radius:999px;
-      background:rgba(255,255,255,.06);
+    .work-item:last-child { border-bottom: none; }
+    .work-item:hover { background: rgba(255, 255, 255, .07); }
+    .work-left {
+      display: flex;
+      align-items: center;
+      gap: 1.6rem;
+    }
+    .work-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, .10);
+      border: 1.5px solid rgba(255, 255, 255, .35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 auto;
+    }
+    .work-icon svg { width: 40px; height: 40px; }
+    .work-info { display: flex; flex-direction: column; gap: .5rem; }
+    .work-num {
+      font-size: .78rem;
+      font-weight: 800;
+      color: var(--text-sub);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .work-title {
+      font-size: clamp(1.6rem, 2.8vw, 2.8rem);
+      margin: 0;
+      font-weight: 900;
+      line-height: 1.15;
+    }
+    .work-summary {
+      margin: .15rem 0 0;
+      font-size: .96rem;
+      color: var(--text-sub);
+      line-height: 1.6;
+      max-width: 720px;
+    }
+    .work-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      margin-top: .35rem;
+    }
+    .work-badge {
+      font-size: .76rem;
+      font-weight: 700;
+      padding: .28rem .75rem;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, .12);
+      border: 1px solid rgba(255, 255, 255, .25);
+    }
+    .work-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      font-size: .95rem;
+      font-weight: 700;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, .32);
+      padding: .65rem 1.2rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .12);
       backdrop-filter: blur(6px);
-      white-space:nowrap;
+      white-space: nowrap;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .work-item:hover .work-cta {
+      background: rgba(255, 255, 255, .24);
+      transform: translateX(4px);
     }
 
-    /* Profile */
-    .company-table{ width:100%; border-collapse:collapse; }
-    .company-table tr{ border-bottom:1px solid rgba(255,255,255,.18); }
-    .company-table th,.company-table td{ padding:1.25rem 2.5rem; text-align:left; vertical-align:top; }
-    .company-table th{ width:30%; font-weight:600; color:var(--text-sub); }
-    .company-table td{ line-height:1.6; }
+    /* 03 Company */
+    .company-table { width: 100%; border-collapse: collapse; }
+    .company-table tr { border-bottom: 1px solid rgba(255, 255, 255, .18); }
+    .company-table tr:last-child { border-bottom: none; }
+    .company-table th, .company-table td {
+      padding: 1.4rem 4rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    .company-table th {
+      width: 28%;
+      font-weight: 700;
+      color: var(--text-sub);
+      font-size: .88rem;
+      letter-spacing: .04em;
+    }
+    .company-table td { line-height: 1.75; font-size: 1rem; }
+    .career-list {
+      margin: .5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: .45rem;
+    }
+    .career-list li { font-size: .92rem; color: var(--text-sub); }
+    .career-list strong { color: #fff; }
+
+    /* 04 Contact Form */
+    .contact-wrap {
+      padding: 3rem 4rem 4rem;
+      max-width: 880px;
+    }
+    .contact-lead {
+      margin: 0 0 2rem;
+      font-size: 1.08rem;
+      color: var(--text-sub);
+      line-height: 1.65;
+    }
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+    .form-group { margin-bottom: 1.5rem; }
+    .form-label {
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      font-weight: 700;
+      font-size: .92rem;
+      margin-bottom: .55rem;
+    }
+    .badge-req {
+      font-size: .7rem;
+      background: #ffffff;
+      color: #3D3D95;
+      padding: .15rem .55rem;
+      border-radius: 4px;
+      font-weight: 900;
+    }
+    .badge-opt {
+      font-size: .7rem;
+      background: rgba(255, 255, 255, .16);
+      color: var(--text-sub);
+      padding: .15rem .55rem;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .form-control {
+      width: 100%;
+      padding: .95rem 1.15rem;
+      border-radius: 10px;
+      border: 1.5px solid rgba(255, 255, 255, .32);
+      background: rgba(15, 15, 50, .38);
+      color: #fff;
+      font-family: inherit;
+      font-size: .95rem;
+      outline: none;
+      transition: border-color .2s, background .2s;
+    }
+    .form-control::placeholder { color: rgba(255, 255, 255, .45); }
+    .form-control:focus {
+      border-color: #fff;
+      background: rgba(15, 15, 50, .58);
+    }
+    select.form-control option {
+      background: #2A2A70;
+      color: #fff;
+    }
+    .privacy-box {
+      height: 175px;
+      overflow-y: auto;
+      padding: 1.15rem 1.35rem;
+      border-radius: 10px;
+      border: 1.5px solid rgba(255, 255, 255, .28);
+      background: rgba(10, 10, 40, .45);
+      font-size: .83rem;
+      line-height: 1.75;
+      color: var(--text-sub);
+      margin-bottom: 1rem;
+    }
+    .privacy-box p { margin: 0 0 .85rem; }
+    .privacy-box p:last-child { margin-bottom: 0; }
+    .privacy-box strong { color: #fff; }
+    .privacy-check-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: .75rem;
+      margin: .75rem 0 1.75rem;
+      cursor: pointer;
+      user-select: none;
+      font-weight: 800;
+      font-size: .98rem;
+      padding: .65rem 1.1rem;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, .08);
+      border: 1px solid rgba(255, 255, 255, .25);
+    }
+    .privacy-check-wrap input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      accent-color: #fff;
+      cursor: pointer;
+    }
+    .submit-btn {
+      appearance: none;
+      width: 100%;
+      padding: 1.15rem 2rem;
+      border-radius: 999px;
+      border: none;
+      background: #fff;
+      color: var(--bg);
+      font-family: inherit;
+      font-size: 1.05rem;
+      font-weight: 900;
+      cursor: pointer;
+      transition: opacity .2s, transform .2s, background .2s;
+    }
+    .submit-btn:hover:not(:disabled) {
+      background: #f0f2ff;
+      transform: translateY(-2px);
+    }
+    .submit-btn:disabled {
+      opacity: .32;
+      cursor: not-allowed;
+    }
+    .form-status {
+      margin-top: 1rem;
+      font-weight: 700;
+      font-size: .95rem;
+      display: none;
+      padding: 1rem 1.2rem;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, .16);
+      border: 1px solid rgba(255, 255, 255, .35);
+    }
 
     /* Footer */
-    .footer{
-      border-top:var(--border-width) solid var(--border);
-      padding:6rem 4rem 3rem;
+    .footer {
+      padding: 3.5rem 4rem 2.8rem;
+      background: var(--bg-dark);
+      display: flex;
+      flex-direction: column;
+      gap: 1.4rem;
     }
-    .footer-big{ font-size:10vw; font-weight:900; line-height:.9; margin-bottom:4rem; }
-    .footer-links{ display:flex; flex-wrap:wrap; gap:1rem 1.6rem; }
-    .footer-links a{
-      color:#fff;
-      text-decoration:none;
-      font-size:1.5rem;
-      border-bottom:1px solid rgba(255,255,255,.25);
+    .footer-lockup {
+      height: 46px;
+      width: auto;
+      display: block;
     }
 
     /* Modal */
-    .modal{
-      position:fixed; inset:0;
-      z-index:10000;
-      display:none;
-      align-items:center;
-      justify-content:center;
-      padding: min(4vw, 24px);
-      background: rgba(7,7,22,.62);
-      backdrop-filter: blur(8px);
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: min(2.5vw, 18px);
+      background: rgba(7, 7, 22, .82);
+      backdrop-filter: blur(10px);
     }
-    .modal[aria-hidden="false"]{ display:flex; }
+    .modal[aria-hidden="false"] { display: flex; }
 
-    .modal-card{
-      width: min(1040px, 100%);
+    .modal-card {
+      width: min(1000px, 100%);
       border-radius: 18px;
-      overflow:hidden;
-      border: 1px solid rgba(255,255,255,.22);
-      background: rgba(255,255,255,.06);
-      box-shadow: 0 25px 80px rgba(0,0,0,.35);
+      border: 1.5px solid rgba(255, 255, 255, .32);
+      background: #252568;
+      box-shadow: 0 25px 80px rgba(0, 0, 0, .55);
+      overflow: hidden;
     }
-    .modal-top{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:1rem;
-      padding: 14px 16px 12px;
+    .modal-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .75rem;
+      padding: 12px 18px;
+      background: #252568;
+      border-bottom: 1px solid rgba(255, 255, 255, .18);
     }
-    .modal-title{
-      font-size: 1.05rem;
+    .modal-title {
+      font-size: 1.1rem;
       font-weight: 900;
-      letter-spacing: -.02em;
-      margin:0;
+      margin: 0;
+      line-height: 1.3;
     }
-    .modal-controls{
-      display:flex;
-      gap:.5rem;
-      align-items:center;
+    .modal-controls {
+      display: flex;
+      gap: .4rem;
+      align-items: center;
+      flex-shrink: 0;
     }
-    .modal-btn{
-      appearance:none;
-      border:1px solid rgba(255,255,255,.22);
-      background: rgba(255,255,255,.08);
-      color:#fff;
-      border-radius: 12px;
-      padding: 10px 12px;
-      cursor:pointer;
-      font-weight: 900;
-      line-height:1;
+    .modal-btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, .28);
+      background: rgba(255, 255, 255, .12);
+      color: #fff;
+      border-radius: 10px;
+      padding: 7px 12px;
+      cursor: pointer;
+      font-weight: 800;
+      line-height: 1;
     }
-
-    .modal-media{
-      position:relative;
-      /* ✅ 画像の外周1pxを背景色に合わせて“色連れ”を消す */
-      background: var(--bg);
-      border-top: 1px solid rgba(255,255,255,.14);
-      padding: 1px; /* ★ 1pxフレーム */
+    .modal-svg-wrap {
+      width: 100%;
+      background: #1E1E50;
+      padding: 6px 10px;
     }
-    .modal-media img{
-      width:100%;
-      height: min(64vh, 560px);
-      display:block;
-      object-fit: contain;
-      background: transparent; /* ★ 画像自体は透明にして親の1pxが効く */
+    .modal-svg-wrap svg {
+      width: 100%;
+      max-height: 68vh;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border-radius: 10px;
     }
-
-    .modal-nav{
-      position:absolute;
-      inset:0;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      pointer-events:none;
-      padding: 0 10px;
+    .modal-foot {
+      padding: 10px 18px 12px;
+      border-top: 1px solid rgba(255, 255, 255, .15);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      background: #252568;
     }
-    .modal-arrow{
-      pointer-events:auto;
-      width:44px;height:44px;
-      border-radius:999px;
-      border:1px solid rgba(255,255,255,.22);
-      background: rgba(255,255,255,.10);
-      backdrop-filter: blur(8px);
-      display:grid;
-      place-items:center;
-      cursor:pointer;
-      font-weight:900;
-      color:#fff;
-    }
-
-    .modal-text{
-      padding: 16px 18px 20px;
-      border-top: 1px solid rgba(255,255,255,.14);
-    }
-    .modal-desc{
-      margin:0;
-      line-height:1.75;
-      color: rgba(255,255,255,.92);
+    .modal-desc {
+      margin: 0;
+      color: var(--text-sub);
       font-weight: 600;
-      font-size: .98rem;
+      font-size: .88rem;
+      line-height: 1.45;
     }
-    .modal-hint{
-      margin: 10px 0 0;
-      opacity: .7;
-      font-size: .85rem;
+    .modal-hint {
+      margin: 0;
+      opacity: .6;
+      font-size: .78rem;
     }
 
-    /* Responsive */
-    @media (max-width: 900px){
-      header{ padding:1.1rem; }
-      .brand-mark{ width:30px;height:30px; }
-      .brand-name{ font-size:1rem; }
-      .hero-title{ font-size:16vw; margin:1.1rem 0 .75rem; }
+    /* スマホ専用最適化スタイル (900px以下) */
+    @media (max-width: 900px) {
+      header { padding: 1rem 1.15rem 1.2rem; }
+      .brand-lockup { height: 30px; }
+      .brand-badge { display: none; }
+      .lang-btn { font-size: .78rem; padding: .4rem .7rem; }
 
-      .grid-section{ grid-template-columns:1fr; background-image:none; }
-      .sticky-col{
-        position:relative;
-        padding:1.1rem 1.25rem;
-        border-bottom:var(--border-width) solid var(--border);
+      .hero-grid { grid-template-columns: 1fr; gap: .8rem; margin: 1.1rem 0 .4rem; }
+      .hero-title {
+        font-size: clamp(2.15rem, 9.2vw, 3.1rem);
+        line-height: 1.02;
+        margin-bottom: .65rem;
+      }
+      .hero-sub {
+        font-size: .92rem;
+        line-height: 1.55;
+      }
+      .hero-visual { display: none; }
+
+      .marquee-wrap { padding: .7rem 0; }
+      .marquee-text { font-size: 1.65rem; margin-right: 1.2rem; }
+
+      .grid-section { grid-template-columns: 1fr; background-image: none; }
+      .sticky-col {
+        position: relative;
+        padding: .75rem 1.15rem;
+        border-bottom: var(--border-width) solid var(--border);
+        background: rgba(0, 0, 0, .14);
+      }
+      .u-caps { font-size: .8rem; }
+
+      .big-lead { padding: 1.5rem 1.15rem; gap: .85rem; }
+      .big-lead .lead-head { font-size: 1.38rem; line-height: 1.38; }
+      .big-lead .lead-sub { font-size: .95rem; line-height: 1.72; }
+
+      .work-item {
+        padding: 1.4rem 1.15rem;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+      }
+      .work-left {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: .9rem;
+      }
+      .work-icon {
+        width: 46px;
+        height: 46px;
+        border-radius: 12px;
+        margin-top: .15rem;
+      }
+      .work-icon svg { width: 26px; height: 26px; }
+      .work-num { font-size: .75rem; }
+      .work-title { font-size: 1.32rem; line-height: 1.28; }
+      .work-summary { font-size: .92rem; line-height: 1.58; margin-top: .2rem; }
+      .work-badges { gap: .4rem; margin-top: .45rem; }
+      .work-badge { font-size: .8rem; padding: .3rem .65rem; }
+      .work-cta {
+        align-self: flex-end;
+        font-size: .88rem;
+        padding: .55rem 1.1rem;
       }
 
-      .big-lead{ padding:1.6rem 1.25rem; gap:.75rem; }
-      .big-lead .lead-head{ font-size: clamp(1.85rem, 6vw, 2.4rem); }
-      .big-lead .lead-sub{ font-size: clamp(1.0rem, 3.8vw, 1.25rem); }
+      .company-table th, .company-table td { display: block; width: 100%; padding: .85rem 1.15rem; }
+      .company-table th { padding-bottom: .25rem; color: #A5B4FC; font-size: .8rem; }
+      .company-table td { padding-top: .15rem; font-size: .95rem; line-height: 1.68; }
+      .career-list li { font-size: .9rem; line-height: 1.55; }
 
-      .work-item{
-        padding:1.4rem 1.25rem;
-        flex-direction:column;
-        align-items:flex-start;
+      .contact-wrap { padding: 1.6rem 1.15rem 2.4rem; }
+      .contact-lead { font-size: .95rem; margin-bottom: 1.4rem; }
+      .form-grid-2 { grid-template-columns: 1fr; gap: 0; }
+      .form-group { margin-bottom: 1.2rem; }
+      .form-label { font-size: .92rem; }
+      .form-control { font-size: 16px; padding: .85rem 1rem; }
+      .privacy-box { height: 140px; font-size: .84rem; padding: .9rem 1rem; }
+      .privacy-check-wrap { width: 100%; justify-content: center; font-size: .94rem; margin: .5rem 0 1.3rem; }
+      .submit-btn { font-size: 1rem; padding: 1rem; }
+
+      .footer { padding: 2.4rem 1.15rem 2rem; }
+      .footer-lockup { height: 36px; }
+
+      .modal { padding: 10px; }
+      .modal-card {
+        width: 100%;
+        max-height: 94svh;
+        display: flex;
+        flex-direction: column;
       }
-      .work-title{ font-size:2rem; }
-      .work-cta{ align-self:flex-start; }
-
-      .company-table th,.company-table td{ display:block; width:100%; padding:.85rem 1.25rem; }
-      .company-table th{ padding-bottom:0; color:#fff; font-size:.8rem; }
-      .company-table td{ padding-top:.5rem; border-bottom:1px solid rgba(255,255,255,.12); }
-
-      .footer{ padding:3.4rem 1.25rem 2.4rem; }
-      .footer-big{ font-size:14vw; margin-bottom:1.8rem; }
-      .footer-links a{ font-size:1.2rem; }
-
-      .modal-media img{ height: min(60vh, 420px); }
-      .modal-arrow{ width:42px;height:42px; }
+      .modal-top { padding: 10px 12px; }
+      .modal-title { font-size: .95rem; }
+      .modal-btn { padding: 6px 10px; font-size: .8rem; }
+      .modal-svg-wrap { padding: 4px 6px; }
+      .modal-svg-wrap svg {
+        max-height: 72svh;
+        width: 100%;
+        height: auto;
+      }
+      .modal-foot { padding: 8px 12px 10px; }
+      .modal-desc { font-size: .82rem; line-height: 1.4; }
+      .modal-hint { display: none; }
     }
   </style>
 </head>
 
 <body>
-  <!-- Splash -->
-  <div class="loader" id="loader" aria-hidden="true"></div>
+  <!-- オープニング・ロゴアニメーション (クリックでも即スキップ可能) -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="splash-stage">
+      <div class="splash-ripple"></div>
+      <div class="splash-ripple r2"></div>
+
+      <!-- 水滴NUマーク -->
+      <svg class="splash-drop" viewBox="160 98 60 60" xmlns="http://www.w3.org/2000/svg">
+        <path d="M 214.164062 131.757812 C 214.074219 144.117188 203.554688 154.0625 190.671875 153.96875 C 177.789062 153.871094 167.425781 143.773438 167.515625 131.410156 C 167.609375 119.050781 191.085938 99.414062 191.085938 99.414062 C 191.085938 99.414062 214.257812 119.394531 214.164062 131.757812 Z" fill="#ffffff"/>
+        <path d="M 194.867188 145.46875 L 188.425781 145.421875 L 176.042969 129.269531 C 175.398438 128.433594 174.933594 127.757812 174.644531 127.242188 L 174.550781 127.242188 C 174.660156 128.097656 174.707031 129.417969 174.691406 131.203125 L 174.585938 145.320312 L 168.621094 145.277344 L 168.804688 120.453125 L 175.667969 120.5 L 187.597656 136.199219 C 188.390625 137.242188 188.875 137.902344 189.050781 138.183594 L 189.148438 138.183594 C 189.023938 137.585938 188.96875 136.441406 188.984375 134.753906 L 189.089844 120.601562 L 195.054688 120.644531 Z" fill="#3D3D95"/>
+        <path d="M 213.0625 134.46875 C 213.0625 141.792969 209.015625 145.457031 200.925781 145.457031 C 193.109375 145.457031 189.203125 141.890625 189.203125 134.753906 L 189.203125 120.464844 L 195.441406 120.464844 L 195.441406 134.785156 C 195.441406 138.875 197.355469 140.921875 201.1875 140.921875 C 204.957031 140.921875 206.84375 138.949219 206.84375 135.007812 L 206.84375 120.464844 L 213.0625 120.464844 Z" fill="#3D3D95"/>
+      </svg>
+
+      <!-- Nu↑↑ Up ワードマーク -->
+      <svg class="splash-word" viewBox="0 0 102 30" xmlns="http://www.w3.org/2000/svg">
+        <path class="sw-char" d="M0 24 L0 4 L4.5 4 L14 16.5 L14 4 L18.5 4 L18.5 24 L14 24 L4.5 11.5 L4.5 24 Z" fill="#ffffff"/>
+        <path class="sw-char" d="M22 10 L26.2 10 L26.2 18.2 C26.2 20.1 27.3 21 29.1 21 C31 21 32.2 19.8 32.2 17.8 L32.2 10 L36.4 10 L36.4 24 L32.4 24 L32.4 22.1 C31.3 23.5 29.7 24.3 27.6 24.3 C24.1 24.3 22 22.1 22 18.6 Z" fill="#ffffff"/>
+        <path class="sw-arrow1" d="M42.5 2.5 L39 8.5 L40.6 8.5 L40.6 24 L44.4 24 L44.4 8.5 L46 8.5 Z" fill="#ffffff"/>
+        <path class="sw-arrow2" d="M51.5 2.5 L48 8.5 L49.6 8.5 L49.6 24 L53.4 24 L53.4 8.5 L55 8.5 Z" fill="#ffffff"/>
+        <path class="sw-char-delay" d="M61 4 L65.6 4 L65.6 16.2 C65.6 19.2 67.4 20.6 70.3 20.6 C73.2 20.6 75 19.2 75 16.2 L75 4 L79.6 4 L79.6 16.4 C79.6 21.6 76 24.4 70.3 24.4 C64.6 24.4 61 21.6 61 16.4 Z" fill="#ffffff"/>
+        <path class="sw-char-delay" d="M83.5 10 L87.5 10 L87.5 12 C88.6 10.5 90.3 9.7 92.4 9.7 C96.2 9.7 99 12.6 99 17 C99 21.4 96.2 24.3 92.4 24.3 C90.4 24.3 88.8 23.6 87.7 22.2 L87.7 29.5 L83.5 29.5 Z M91.2 20.9 C93.4 20.9 94.8 19.3 94.8 17 C94.8 14.7 93.4 13.1 91.2 13.1 C89 13.1 87.6 14.7 87.6 17 C87.6 19.3 89 20.9 91.2 20.9 Z" fill="#ffffff"/>
+      </svg>
+
+      <div class="splash-tagline">FROM NULL TO NEXT BUSINESS</div>
+
+      <div class="splash-bar-wrap">
+        <div class="splash-bar"></div>
+      </div>
+    </div>
+  </div>
 
   <!-- Works modal -->
   <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
@@ -444,15 +921,9 @@
         </div>
       </div>
 
-      <div class="modal-media">
-        <img id="modalImg" alt="" loading="eager" />
-        <div class="modal-nav" aria-hidden="true">
-          <button class="modal-arrow" id="modalPrev" type="button" aria-label="Previous">←</button>
-          <button class="modal-arrow" id="modalNext" type="button" aria-label="Next">→</button>
-        </div>
-      </div>
+      <div class="modal-svg-wrap" id="modalSvgContainer"></div>
 
-      <div class="modal-text">
+      <div class="modal-foot">
         <p class="modal-desc" id="modalDesc"></p>
         <p class="modal-hint" id="modalHint"></p>
       </div>
@@ -461,210 +932,1239 @@
 
   <header>
     <div class="header-top">
-      <!-- ✅ 左上ロゴ：ファビコンと同じ水滴NUマーク -->
       <div class="brand" aria-label="Null Up">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="160 98 60 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Null Up mark">
-            <path class="logo-primary" d="M 214.164062 131.757812 C 214.074219 144.117188 203.554688 154.0625 190.671875 153.96875 C 177.789062 153.871094 167.425781 143.773438 167.515625 131.410156 C 167.609375 119.050781 191.085938 99.414062 191.085938 99.414062 C 191.085938 99.414062 214.257812 119.394531 214.164062 131.757812 Z"/>
-            <path class="logo-secondary" d="M 194.867188 145.46875 L 188.425781 145.421875 L 176.042969 129.269531 C 175.398438 128.433594 174.933594 127.757812 174.644531 127.242188 L 174.550781 127.242188 C 174.660156 128.097656 174.707031 129.417969 174.691406 131.203125 L 174.585938 145.320312 L 168.621094 145.277344 L 168.804688 120.453125 L 175.667969 120.5 L 187.597656  136.199219 C 188.390625 137.242188 188.875 137.902344 189.050781 138.183594 L 189.148438 138.183594 C 189.023938 137.585938 188.96875 136.441406 188.984375 134.753906 L 189.089844 120.601562 L 195.054688 120.644531 Z"/>
-            <path class="logo-secondary" d="M 213.0625 134.46875 C 213.0625 141.792969 209.015625 145.457031 200.925781 145.457031 C 193.109375 145.457031 189.203125 141.890625 189.203125 134.753906 L 189.203125 120.464844 L 195.441406 120.464844 L 195.441406 134.785156 C 195.441406 138.875 197.355469 140.921875 201.1875 140.921875 C 204.957031 140.921875 206.84375 138.949219 206.84375 135.007812 L 206.84375 120.464844 L 213.0625 120.464844 Z"/>
-          </svg>
-        </span>
-        <div class="brand-name">Null Up</div>
+        <svg class="brand-lockup" viewBox="0 0 152 44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Null Up">
+          <g transform="translate(-116, -68) scale(0.70)">
+            <path d="M 214.164 131.758 C 214.074 144.117 203.555 154.062 190.672 153.969 C 177.789 153.871 167.426 143.773 167.516 131.410 C 167.609 119.051 191.086 99.414 191.086 99.414 C 191.086 99.414 214.258 119.395 214.164 131.758 Z" fill="#ffffff"/>
+            <path d="M 194.867 145.469 L 188.426 145.422 L 176.043 129.270 C 175.398 128.434 174.934 127.758 174.645 127.242 L 174.551 127.242 C 174.660 128.098 174.707 129.418 174.691 131.203 L 174.586 145.320 L 168.621 145.277 L 168.805 120.453 L 175.668 120.500 L 187.598 136.199 C 188.391 137.242 188.875 137.902 189.051 138.184 L 189.148 138.184 C 189.024 137.586 188.969 136.441 188.984 134.754 L 189.090 120.602 L 195.055 120.645 Z" fill="#3D3D95"/>
+            <path d="M 213.062 134.469 C 213.062 141.793 209.016 145.457 200.926 145.457 C 193.109 145.457 189.203 141.891 189.203 134.754 L 189.203 120.465 L 195.441 120.465 L 195.441 134.785 C 195.441 138.875 197.355 140.922 201.188 140.922 C 204.957 140.922 206.844 138.949 206.844 135.008 L 206.844 120.465 L 213.062 120.465 Z" fill="#3D3D95"/>
+          </g>
+          <g transform="translate(42, 9) scale(1.05)">
+            <path d="M0 24 L0 4 L4.5 4 L14 16.5 L14 4 L18.5 4 L18.5 24 L14 24 L4.5 11.5 L4.5 24 Z" fill="#ffffff"/>
+            <path d="M22 10 L26.2 10 L26.2 18.2 C26.2 20.1 27.3 21 29.1 21 C31 21 32.2 19.8 32.2 17.8 L32.2 10 L36.4 10 L36.4 24 L32.4 24 L32.4 22.1 C31.3 23.5 29.7 24.3 27.6 24.3 C24.1 24.3 22 22.1 22 18.6 Z" fill="#ffffff"/>
+            <path d="M42.5 2.5 L39 8.5 L40.6 8.5 L40.6 24 L44.4 24 L44.4 8.5 L46 8.5 Z" fill="#ffffff"/>
+            <path d="M51.5 2.5 L48 8.5 L49.6 8.5 L49.6 24 L53.4 24 L53.4 8.5 L55 8.5 Z" fill="#ffffff"/>
+            <path d="M61 4 L65.6 4 L65.6 16.2 C65.6 19.2 67.4 20.6 70.3 20.6 C73.2 20.6 75 19.2 75 16.2 L75 4 L79.6 4 L79.6 16.4 C79.6 21.6 76 24.4 70.3 24.4 C64.6 24.4 61 21.6 61 16.4 Z" fill="#ffffff"/>
+            <path d="M83.5 10 L87.5 10 L87.5 12 C88.6 10.5 90.3 9.7 92.4 9.7 C96.2 9.7 99 12.6 99 17 C99 21.4 96.2 24.3 92.4 24.3 C90.4 24.3 88.8 23.6 87.7 22.2 L87.7 29.5 L83.5 29.5 Z M91.2 20.9 C93.4 20.9 94.8 19.3 94.8 17 C94.8 14.7 93.4 13.1 91.2 13.1 C89 13.1 87.6 14.7 87.6 17 C87.6 19.3 89 20.9 91.2 20.9 Z" fill="#ffffff"/>
+          </g>
+        </svg>
+        <span class="brand-badge">Named by Yoshiki Okamoto</span>
       </div>
 
       <nav class="lang-switch" aria-label="Language">
-        <button class="lang-btn" type="button" id="lang-ja" aria-pressed="false">日本語</button>
+        <button class="lang-btn" type="button" id="lang-ja" aria-pressed="true">日本語</button>
         <button class="lang-btn" type="button" id="lang-en" aria-pressed="false">ENGLISH</button>
       </nav>
     </div>
 
-    <h1 class="hero-title" id="hero-title">CREATING<br>GAMING TRENDS.</h1>
+    <div class="hero-grid">
+      <div>
+        <h1 class="hero-title" id="hero-title">FROM NULL<br>TO NEXT BUSINESS.</h1>
+        <p class="hero-sub" id="hero-sub">Nullから、次の事業をつくる。｜Null Upはゲーム業界の外部Business Development Companyです。</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 320 260" xmlns="http://www.w3.org/2000/svg">
+          <circle class="orbit-ring" cx="160" cy="130" r="105" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.28)" stroke-width="1.5" stroke-dasharray="6 6"/>
+          <ellipse cx="160" cy="130" rx="115" ry="42" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="1.5" transform="rotate(-20 160 130)"/>
+          <ellipse cx="160" cy="130" rx="115" ry="42" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="1.5" transform="rotate(20 160 130)"/>
+          <circle cx="160" cy="130" r="64" fill="#3D3D95" stroke="#ffffff" stroke-width="2.5"/>
+          <g transform="translate(160, 110) scale(0.95) translate(-191, -127)">
+            <path d="M 214.164 131.758 C 214.074 144.117 203.555 154.062 190.672 153.969 C 177.789 153.871 167.426 143.773 167.516 131.410 C 167.609 119.051 191.086 99.414 191.086 99.414 C 191.086 99.414 214.258 119.395 214.164 131.758 Z" fill="#ffffff"/>
+            <path d="M 194.867 145.469 L 188.426 145.422 L 176.043 129.270 C 175.398 128.434 174.934 127.758 174.645 127.242 L 174.551 127.242 C 174.660 128.098 174.707 129.418 174.691 131.203 L 174.586 145.320 L 168.621 145.277 L 168.805 120.453 L 175.668 120.500 L 187.598 136.199 C 188.391 137.242 188.875 137.902 189.051 138.184 L 189.148 138.184 C 189.024 137.586 188.969 136.441 188.984 134.754 L 189.090 120.602 L 195.055 120.645 Z" fill="#3D3D95"/>
+            <path d="M 213.062 134.469 C 213.062 141.793 209.016 145.457 200.926 145.457 C 193.109 145.457 189.203 141.891 189.203 134.754 L 189.203 120.465 L 195.441 120.465 L 195.441 134.785 C 195.441 138.875 197.355 140.922 201.188 140.922 C 204.957 140.922 206.844 138.949 206.844 135.008 L 206.844 120.465 L 213.062 120.465 Z" fill="#3D3D95"/>
+          </g>
+          <g transform="translate(118, 144) scale(0.85)">
+            <path d="M0 24 L0 4 L4.5 4 L14 16.5 L14 4 L18.5 4 L18.5 24 L14 24 L4.5 11.5 L4.5 24 Z" fill="#ffffff"/>
+            <path d="M22 10 L26.2 10 L26.2 18.2 C26.2 20.1 27.3 21 29.1 21 C31 21 32.2 19.8 32.2 17.8 L32.2 10 L36.4 10 L36.4 24 L32.4 24 L32.4 22.1 C31.3 23.5 29.7 24.3 27.6 24.3 C24.1 24.3 22 22.1 22 18.6 Z" fill="#ffffff"/>
+            <path d="M42.5 2.5 L39 8.5 L40.6 8.5 L40.6 24 L44.4 24 L44.4 8.5 L46 8.5 Z" fill="#ffffff"/>
+            <path d="M51.5 2.5 L48 8.5 L49.6 8.5 L49.6 24 L53.4 24 L53.4 8.5 L55 8.5 Z" fill="#ffffff"/>
+            <path d="M61 4 L65.6 4 L65.6 16.2 C65.6 19.2 67.4 20.6 70.3 20.6 C73.2 20.6 75 19.2 75 16.2 L75 4 L79.6 4 L79.6 16.4 C79.6 21.6 76 24.4 70.3 24.4 C64.6 24.4 61 21.6 61 16.4 Z" fill="#ffffff"/>
+            <path d="M83.5 10 L87.5 10 L87.5 12 C88.6 10.5 90.3 9.7 92.4 9.7 C96.2 9.7 99 12.6 99 17 C99 21.4 96.2 24.3 92.4 24.3 C90.4 24.3 88.8 23.6 87.7 22.2 L87.7 29.5 L83.5 29.5 Z M91.2 20.9 C93.4 20.9 94.8 19.3 94.8 17 C94.8 14.7 93.4 13.1 91.2 13.1 C89 13.1 87.6 14.7 87.6 17 C87.6 19.3 89 20.9 91.2 20.9 Z" fill="#ffffff"/>
+          </g>
+          <g class="node-float-1">
+            <circle cx="64" cy="86" r="18" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <text x="64" y="90" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">DEV</text>
+          </g>
+          <g class="node-float-2">
+            <circle cx="256" cy="86" r="18" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <text x="256" y="90" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">PUB</text>
+          </g>
+          <g class="node-float-3">
+            <circle cx="78" cy="192" r="18" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <text x="78" y="196" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">TECH</text>
+          </g>
+          <g class="node-float-4">
+            <circle cx="242" cy="192" r="18" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <text x="242" y="196" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">IP</text>
+          </g>
+        </svg>
+      </div>
+    </div>
   </header>
 
   <div class="marquee-wrap">
-    <div class="marquee-content" id="marquee-text">
-      <span class="marquee-text">CREATING NEW GAMING TRENDS WITH NEW TECHNOLOGY! / CREATING NEW GAMING TRENDS WITH NEW TECHNOLOGY! / CREATING NEW GAMING TRENDS WITH NEW TECHNOLOGY! / </span>
+    <div class="marquee-content">
+      <span class="marquee-text">CONNECT GAMES. EXPAND POSSIBILITIES. / GLOBAL BIZDEV / RESOURCE OPTIMIZATION / NEW MARKET CO-CREATION / </span>
+      <span class="marquee-text">CONNECT GAMES. EXPAND POSSIBILITIES. / GLOBAL BIZDEV / RESOURCE OPTIMIZATION / NEW MARKET CO-CREATION / </span>
     </div>
   </div>
 
+  <!-- 01 / VISION -->
   <section class="grid-section">
-    <div class="sticky-col"><span class="u-caps" id="sec1-title">01 / Manifesto</span></div>
+    <div class="sticky-col"><span class="u-caps" id="sec1-title">01 / Vision</span></div>
     <div class="content-col">
-      <p id="main-lead" class="big-lead"></p>
+      <div id="main-lead" class="big-lead"></div>
     </div>
   </section>
 
+  <!-- 02 / SERVICES -->
   <section class="grid-section">
-    <div class="sticky-col"><span class="u-caps" id="sec2-title">02 / Works</span></div>
+    <div class="sticky-col"><span class="u-caps" id="sec2-title">02 / Services</span></div>
     <div class="content-col" id="works-container"></div>
   </section>
 
+  <!-- 03 / PROFILE & COMPANY -->
   <section class="grid-section">
-    <div class="sticky-col"><span class="u-caps" id="sec3-title">03 / Profile</span></div>
+    <div class="sticky-col"><span class="u-caps" id="sec3-title">03 / Company</span></div>
     <div class="content-col">
       <table class="company-table">
-        <tr><th>COMPANY NAME</th><td id="co-name">Null Up.LLC</td></tr>
-        <tr><th>ESTABLISHED</th><td>2023.07.12</td></tr>
-        <tr><th>BUSINESS</th><td id="co-business">ゲーム・エンタメ企業支援 / 営業代行 / M＆A支援</td></tr>
-        <tr><th>REPRESENTATIVE</th><td>Shunya Saito</td></tr>
+        <tr>
+          <th>COMPANY NAME</th>
+          <td id="co-name">合同会社Null Up（Null Up LLC）</td>
+        </tr>
+        <tr>
+          <th>ESTABLISHED</th>
+          <td id="co-est">2023年7月12日</td>
+        </tr>
+        <tr>
+          <th>CAPITAL</th>
+          <td id="co-cap">100万円</td>
+        </tr>
+        <tr>
+          <th>REPRESENTATIVE</th>
+          <td id="co-rep"></td>
+        </tr>
+        <tr>
+          <th>BUSINESS</th>
+          <td id="co-business"></td>
+        </tr>
       </table>
     </div>
   </section>
 
+  <!-- 04 / CONTACT FORM -->
+  <section class="grid-section" id="contact">
+    <div class="sticky-col"><span class="u-caps" id="sec4-title">04 / Contact</span></div>
+    <div class="content-col">
+      <div class="contact-wrap">
+        <p class="contact-lead" id="contact-lead"></p>
+
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+          <input type="hidden" name="subject" value="【Null Up Webサイト】新しいお問い合わせ">
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label class="form-label" for="f-company">
+                <span id="lbl-company">貴社名・ご所属</span>
+                <span class="badge-req" id="lbl-req0">必須</span>
+              </label>
+              <input class="form-control" type="text" id="f-company" name="company" required placeholder="株式会社〇〇" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="f-name">
+                <span id="lbl-name">お名前</span>
+                <span class="badge-req" id="lbl-req1">必須</span>
+              </label>
+              <input class="form-control" type="text" id="f-name" name="name" required placeholder="山田 太郎" />
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label class="form-label" for="f-email">
+                <span id="lbl-email">メールアドレス</span>
+                <span class="badge-req" id="lbl-req2">必須</span>
+              </label>
+              <input class="form-control" type="email" id="f-email" name="email" required placeholder="your@email.com" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="f-phone">
+                <span id="lbl-phone">お電話番号</span>
+                <span class="badge-opt" id="lbl-opt1">任意</span>
+              </label>
+              <input class="form-control" type="tel" id="f-phone" name="phone" placeholder="03-0000-0000 / 090-0000-0000" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="f-category">
+              <span id="lbl-cat">ご相談項目</span>
+              <span class="badge-req" id="lbl-req3">必須</span>
+            </label>
+            <select class="form-control" id="f-category" name="category" required></select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="f-message">
+              <span id="lbl-msg">お問い合わせ内容</span>
+              <span class="badge-req" id="lbl-req4">必須</span>
+            </label>
+            <textarea class="form-control" id="f-message" name="message" rows="4" required placeholder="ご相談の概要やご希望のミーティング時期などをご記入ください。"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" id="lbl-privacy">個人情報の取り扱いについて（プライバシーポリシー）</label>
+            <div class="privacy-box" id="privacy-content"></div>
+
+            <label class="privacy-check-wrap">
+              <input type="checkbox" id="privacy-agree" />
+              <span id="lbl-agree">プライバシーポリシーに同意する</span>
+            </label>
+          </div>
+
+          <button class="submit-btn" type="submit" id="submit-btn" disabled>上記に同意して送信する</button>
+          <div class="form-status" id="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
   <footer class="footer">
-    <div class="footer-big" id="footer-title">LET'S TALK.</div>
-    <div class="footer-links" id="footer-links"></div>
-    <div style="margin-top:4rem;opacity:.5;font-size:.8rem;">&copy; <span id="year"></span> <span id="footer-copy"></span></div>
+    <svg class="footer-lockup" viewBox="0 0 152 44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Null Up">
+      <g transform="translate(-116, -68) scale(0.70)">
+        <path d="M 214.164 131.758 C 214.074 144.117 203.555 154.062 190.672 153.969 C 177.789 153.871 167.426 143.773 167.516 131.410 C 167.609 119.051 191.086 99.414 191.086 99.414 C 191.086 99.414 214.258 119.395 214.164 131.758 Z" fill="#ffffff"/>
+        <path d="M 194.867 145.469 L 188.426 145.422 L 176.043 129.270 C 175.398 128.434 174.934 127.758 174.645 127.242 L 174.551 127.242 C 174.660 128.098 174.707 129.418 174.691 131.203 L 174.586 145.320 L 168.621 145.277 L 168.805 120.453 L 175.668 120.500 L 187.598 136.199 C 188.391 137.242 188.875 137.902 189.051 138.184 L 189.148 138.184 C 189.024 137.586 188.969 136.441 188.984 134.754 L 189.090 120.602 L 195.055 120.645 Z" fill="#3D3D95"/>
+        <path d="M 213.062 134.469 C 213.062 141.793 209.016 145.457 200.926 145.457 C 193.109 145.457 189.203 141.891 189.203 134.754 L 189.203 120.465 L 195.441 120.465 L 195.441 134.785 C 195.441 138.875 197.355 140.922 201.188 140.922 C 204.957 140.922 206.844 138.949 206.844 135.008 L 206.844 120.465 L 213.062 120.465 Z" fill="#3D3D95"/>
+      </g>
+      <g transform="translate(42, 9) scale(1.05)">
+        <path d="M0 24 L0 4 L4.5 4 L14 16.5 L14 4 L18.5 4 L18.5 24 L14 24 L4.5 11.5 L4.5 24 Z" fill="#ffffff"/>
+        <path d="M22 10 L26.2 10 L26.2 18.2 C26.2 20.1 27.3 21 29.1 21 C31 21 32.2 19.8 32.2 17.8 L32.2 10 L36.4 10 L36.4 24 L32.4 24 L32.4 22.1 C31.3 23.5 29.7 24.3 27.6 24.3 C24.1 24.3 22 22.1 22 18.6 Z" fill="#ffffff"/>
+        <path d="M42.5 2.5 L39 8.5 L40.6 8.5 L40.6 24 L44.4 24 L44.4 8.5 L46 8.5 Z" fill="#ffffff"/>
+        <path d="M51.5 2.5 L48 8.5 L49.6 8.5 L49.6 24 L53.4 24 L53.4 8.5 L55 8.5 Z" fill="#ffffff"/>
+        <path d="M61 4 L65.6 4 L65.6 16.2 C65.6 19.2 67.4 20.6 70.3 20.6 C73.2 20.6 75 19.2 75 16.2 L75 4 L79.6 4 L79.6 16.4 C79.6 21.6 76 24.4 70.3 24.4 C64.6 24.4 61 21.6 61 16.4 Z" fill="#ffffff"/>
+        <path d="M83.5 10 L87.5 10 L87.5 12 C88.6 10.5 90.3 9.7 92.4 9.7 C96.2 9.7 99 12.6 99 17 C99 21.4 96.2 24.3 92.4 24.3 C90.4 24.3 88.8 23.6 87.7 22.2 L87.7 29.5 L83.5 29.5 Z M91.2 20.9 C93.4 20.9 94.8 19.3 94.8 17 C94.8 14.7 93.4 13.1 91.2 13.1 C89 13.1 87.6 14.7 87.6 17 C87.6 19.3 89 20.9 91.2 20.9 Z" fill="#ffffff"/>
+      </g>
+    </svg>
+    <div style="opacity:.65;font-size:.85rem;">&copy; 2023 - <span id="year">2026</span> Null Up.LLC. All Rights Reserved.</div>
   </footer>
 
-  <script>
-    const config = {
-      works: [
-        { key: 1, img: "image/image1.jpg" },
-        { key: 2, img: "image/image2.jpg" },
-        { key: 3, img: "image/image3.jpg" },
-        { key: 4, img: "image/image4.jpg" },
-      ],
-      locales: {
-        ja: {
-          heroTitle: "CREATING<br>GAMING TRENDS.",
-          lead: "<span class='lead-head'>挑戦者と未来をつくる。</span><span class='lead-sub'>Null Upは、新技術でエンタメの可能性を広げる企業を支援します！</span>",
-          worksTitle: "02 / Works",
-          manifestoTitle: "01 / Manifesto",
-          profileTitle: "03 / Profile",
-          footerTitle: "LET'S TALK.",
-          business: "ゲーム・エンタメ企業支援 / 営業代行 / M＆A支援",
-          footerCopy: "Null Up.LLC",
-          modalHint: "左右ボタン / キーボード ← → / 画面外タップ / ESC で閉じる",
-          cta: "View",
-          workText: {
-            1:{ title:"Blockchain", desc:"ブロックチェーンゲーム企業を支援し、安心安全なオンボーディングから大手PF連携、グラント獲得まで一貫して伴走します。" },
-            2:{ title:"AI", desc:"AIを活用した新規サービス創出から、AIツールの営業代行まで。事業成長を加速させる実践的な支援を提供します。" },
-            3:{ title:"Metaverse", desc:"Roblox・Fortniteなどのメタバース開発を行う企業や、これから参入するクライアントを支援し、新しい体験づくりを後押しします。" },
-            4:{ title:"M&A", desc:"M&Aを望む企業同士のマッチングから、プロジェクトファイナンス支援まで。成長戦略に最適な選択を実現するサポートを行います。" }
-          }
-        },
-        en: {
-          heroTitle: "CREATING<br>GAMING TRENDS.",
-          lead: "<span class='lead-head'>Build the future with challengers.</span><span class='lead-sub'>Null Up supports companies expanding entertainment possibilities through new technology.</span>",
-          worksTitle: "02 / Works",
-          manifestoTitle: "01 / Manifesto",
-          profileTitle: "03 / Profile",
-          footerTitle: "LET'S TALK.",
-          business: "Game & entertainment support / Sales outsourcing / M&A advisory",
-          footerCopy: "Null Up.LLC",
-          modalHint: "Use arrows / ← → keys / tap outside / ESC to close",
-          cta: "View",
-          workText: {
-            1:{ title:"Blockchain", desc:"We support blockchain game teams end-to-end—from safe onboarding to major platform partnerships and grant acquisition." },
-            2:{ title:"AI", desc:"From creating new services with AI to outbound sales for AI tools—we deliver practical support that accelerates growth." },
-            3:{ title:"Metaverse", desc:"We help studios building on platforms like Roblox and Fortnite—and guide newcomers in crafting next-gen experiences." },
-            4:{ title:"M&A", desc:"From partner matching to project finance support—we help you execute the right choice for your growth strategy." }
-          }
-        }
-      },
-      links: [{ label:"Contact", url:"mailto:shunya.s@null-up.com" }]
+  <!-- data-cfasync="false" でCloudflare Rocket Loaderによるスクリプト停止を防止 -->
+  <script data-cfasync="false">
+    const SVG_LOGO_HORIZ = (x, y, scale=1) => `
+      <g transform="translate(${x}, ${y}) scale(${scale})">
+        <g transform="translate(-90, -53) scale(0.54)">
+          <path d="M 214.164 131.758 C 214.074 144.117 203.555 154.062 190.672 153.969 C 177.789 153.871 167.426 143.773 167.516 131.410 C 167.609 119.051 191.086 99.414 191.086 99.414 C 191.086 99.414 214.258 119.395 214.164 131.758 Z" fill="#ffffff"/>
+          <path d="M 194.867 145.469 L 188.426 145.422 L 176.043 129.270 C 175.398 128.434 174.934 127.758 174.645 127.242 L 174.551 127.242 C 174.660 128.098 174.707 129.418 174.691 131.203 L 174.586 145.320 L 168.621 145.277 L 168.805 120.453 L 175.668 120.500 L 187.598 136.199 C 188.391 137.242 188.875 137.902 189.051 138.184 L 189.148 138.184 C 189.024 137.586 188.969 136.441 188.984 134.754 L 189.090 120.602 L 195.055 120.645 Z" fill="#3D3D95"/>
+          <path d="M 213.062 134.469 C 213.062 141.793 209.016 145.457 200.926 145.457 C 193.109 145.457 189.203 141.891 189.203 134.754 L 189.203 120.465 L 195.441 120.465 L 195.441 134.785 C 195.441 138.875 197.355 140.922 201.188 140.922 C 204.957 140.922 206.844 138.949 206.844 135.008 L 206.844 120.465 L 213.062 120.465 Z" fill="#3D3D95"/>
+        </g>
+        <g transform="translate(32, 4) scale(0.82)">
+          <path d="M0 24 L0 4 L4.5 4 L14 16.5 L14 4 L18.5 4 L18.5 24 L14 24 L4.5 11.5 L4.5 24 Z" fill="#ffffff"/>
+          <path d="M22 10 L26.2 10 L26.2 18.2 C26.2 20.1 27.3 21 29.1 21 C31 21 32.2 19.8 32.2 17.8 L32.2 10 L36.4 10 L36.4 24 L32.4 24 L32.4 22.1 C31.3 23.5 29.7 24.3 27.6 24.3 C24.1 24.3 22 22.1 22 18.6 Z" fill="#ffffff"/>
+          <path d="M42.5 2.5 L39 8.5 L40.6 8.5 L40.6 24 L44.4 24 L44.4 8.5 L46 8.5 Z" fill="#ffffff"/>
+          <path d="M51.5 2.5 L48 8.5 L49.6 8.5 L49.6 24 L53.4 24 L53.4 8.5 L55 8.5 Z" fill="#ffffff"/>
+          <path d="M61 4 L65.6 4 L65.6 16.2 C65.6 19.2 67.4 20.6 70.3 20.6 C73.2 20.6 75 19.2 75 16.2 L75 4 L79.6 4 L79.6 16.4 C79.6 21.6 76 24.4 70.3 24.4 C64.6 24.4 61 21.6 61 16.4 Z" fill="#ffffff"/>
+          <path d="M83.5 10 L87.5 10 L87.5 12 C88.6 10.5 90.3 9.7 92.4 9.7 C96.2 9.7 99 12.6 99 17 C99 21.4 96.2 24.3 92.4 24.3 C90.4 24.3 88.8 23.6 87.7 22.2 L87.7 29.5 L83.5 29.5 Z M91.2 20.9 C93.4 20.9 94.8 19.3 94.8 17 C94.8 14.7 93.4 13.1 91.2 13.1 C89 13.1 87.6 14.7 87.6 17 C87.6 19.3 89 20.9 91.2 20.9 Z" fill="#ffffff"/>
+        </g>
+      </g>`;
+
+    const SVG_LOGO_TOP_RIGHT = SVG_LOGO_HORIZ(808, 12, 1);
+
+    const SVG_CENTER_VERTICAL_LOGO = (cx, dropY, wordY) => `
+      <g transform="translate(${cx}, ${dropY}) scale(1.02) translate(-191, -127)">
+        <path d="M 214.164 131.758 C 214.074 144.117 203.555 154.062 190.672 153.969 C 177.789 153.871 167.426 143.773 167.516 131.410 C 167.609 119.051 191.086 99.414 191.086 99.414 C 191.086 99.414 214.258 119.395 214.164 131.758 Z" fill="#ffffff"/>
+        <path d="M 194.867 145.469 L 188.426 145.422 L 176.043 129.270 C 175.398 128.434 174.934 127.758 174.645 127.242 L 174.551 127.242 C 174.660 128.098 174.707 129.418 174.691 131.203 L 174.586 145.320 L 168.621 145.277 L 168.805 120.453 L 175.668 120.500 L 187.598 136.199 C 188.391 137.242 188.875 137.902 189.051 138.184 L 189.148 138.184 C 189.024 137.586 188.969 136.441 188.984 134.754 L 189.090 120.602 L 195.055 120.645 Z" fill="#3D3D95"/>
+        <path d="M 213.062 134.469 C 213.062 141.793 209.016 145.457 200.926 145.457 C 193.109 145.457 189.203 141.891 189.203 134.754 L 189.203 120.465 L 195.441 120.465 L 195.441 134.785 C 195.441 138.875 197.355 140.922 201.188 140.922 C 204.957 140.922 206.844 138.949 206.844 135.008 L 206.844 120.465 L 213.062 120.465 Z" fill="#3D3D95"/>
+      </g>
+      <g transform="translate(${cx - 45}, ${wordY}) scale(0.9)">
+        <path d="M0 24 L0 4 L4.5 4 L14 16.5 L14 4 L18.5 4 L18.5 24 L14 24 L4.5 11.5 L4.5 24 Z" fill="#ffffff"/>
+        <path d="M22 10 L26.2 10 L26.2 18.2 C26.2 20.1 27.3 21 29.1 21 C31 21 32.2 19.8 32.2 17.8 L32.2 10 L36.4 10 L36.4 24 L32.4 24 L32.4 22.1 C31.3 23.5 29.7 24.3 27.6 24.3 C24.1 24.3 22 22.1 22 18.6 Z" fill="#ffffff"/>
+        <path d="M42.5 2.5 L39 8.5 L40.6 8.5 L40.6 24 L44.4 24 L44.4 8.5 L46 8.5 Z" fill="#ffffff"/>
+        <path d="M51.5 2.5 L48 8.5 L49.6 8.5 L49.6 24 L53.4 24 L53.4 8.5 L55 8.5 Z" fill="#ffffff"/>
+        <path d="M61 4 L65.6 4 L65.6 16.2 C65.6 19.2 67.4 20.6 70.3 20.6 C73.2 20.6 75 19.2 75 16.2 L75 4 L79.6 4 L79.6 16.4 C79.6 21.6 76 24.4 70.3 24.4 C64.6 24.4 61 21.6 61 16.4 Z" fill="#ffffff"/>
+        <path d="M83.5 10 L87.5 10 L87.5 12 C88.6 10.5 90.3 9.7 92.4 9.7 C96.2 9.7 99 12.6 99 17 C99 21.4 96.2 24.3 92.4 24.3 C90.4 24.3 88.8 23.6 87.7 22.2 L87.7 29.5 L83.5 29.5 Z M91.2 20.9 C93.4 20.9 94.8 19.3 94.8 17 C94.8 14.7 93.4 13.1 91.2 13.1 C89 13.1 87.6 14.7 87.6 17 C87.6 19.3 89 20.9 91.2 20.9 Z" fill="#ffffff"/>
+      </g>`;
+
+    const SERVICE_ICONS = {
+      1: `<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="18" stroke="#ffffff" stroke-width="2.2"/><ellipse cx="24" cy="24" rx="9" ry="18" stroke="#ffffff" stroke-width="1.8"/><line x1="6" y1="24" x2="42" y2="24" stroke="#ffffff" stroke-width="1.8"/></svg>`,
+      2: `<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="10" width="32" height="11" rx="3" stroke="#ffffff" stroke-width="2.2"/><circle cx="14" cy="15.5" r="2" fill="#ffffff"/><rect x="8" y="27" width="32" height="11" rx="3" stroke="#ffffff" stroke-width="2.2"/><circle cx="14" cy="32.5" r="2" fill="#ffffff"/></svg>`,
+      3: `<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><polygon points="24,6 42,15 42,33 24,42 6,33 6,15" stroke="#ffffff" stroke-width="2.2" fill="rgba(255,255,255,0.12)"/><polyline points="6,15 24,24 42,15" stroke="#ffffff" stroke-width="1.8"/><line x1="24" y1="24" x2="24" y2="42" stroke="#ffffff" stroke-width="1.8"/></svg>`,
+      4: `<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="19" cy="24" r="10" stroke="#ffffff" stroke-width="2.2"/><circle cx="29" cy="24" r="10" stroke="#ffffff" stroke-width="2.2"/></svg>`
     };
 
-    const $ = (id)=>document.getElementById(id);
-    const setHTML = (id, html)=>{ const el=$(id); if(el) el.innerHTML=html; };
-    const setText = (id, t)=>{ const el=$(id); if(el) el.textContent=t; };
+    // PC用モーダルSVG（横ワイド 960x390）
+    const MODAL_SVGS_PC = {
+      ja: {
+        1: `<svg viewBox="0 0 960 390" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter','Noto Sans JP',sans-serif;">
+          <rect width="960" height="390" rx="12" fill="#23235E"/>
+          <line x1="0" y1="54" x2="960" y2="54" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+          <rect x="24" y="13" width="155" height="28" rx="14" fill="#3D3D95" stroke="rgba(255,255,255,0.4)"/>
+          <text x="101" y="31" fill="#fff" font-size="10" font-weight="800" text-anchor="middle">01 / GLOBAL BIZDEV</text>
+          <text x="194" y="33" fill="#fff" font-size="17" font-weight="900">国内外BizDev・市場開拓｜Developer ⇔ Publisher Matching</text>
+          ${SVG_LOGO_TOP_RIGHT}
+          <rect x="24" y="70" width="340" height="302" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="44" y="86" width="144" height="22" rx="5" fill="#ffffff"/>
+          <text x="116" y="101" fill="#3D3D95" font-size="10.5" font-weight="900" text-anchor="middle">国内デベロッパー向け</text>
+          <text x="44" y="130" fill="#fff" font-size="19" font-weight="900">Global Publisher Access</text>
+          <text x="44" y="152" fill="#E5E7FF" font-size="11">北米・韓国等の現地ネットワークで海外開拓・資金獲得</text>
+          <rect x="44" y="166" width="300" height="132" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.15)"/>
+          <text x="58" y="192" fill="#fff" font-size="11.5" font-weight="800">✓ パブリッシャー・投資家候補の選定</text>
+          <text x="58" y="220" fill="#fff" font-size="11.5" font-weight="800">✓ 企画整理・ピッチ資料ブラッシュアップ</text>
+          <text x="58" y="248" fill="#fff" font-size="11.5" font-weight="800">✓ 現地ネイティブ視点でのフィードバック</text>
+          <text x="58" y="276" fill="#fff" font-size="11.5" font-weight="800">✓ 商談設定・同席・契約成約まで一貫伴走</text>
+          <rect x="44" y="310" width="300" height="46" rx="8" fill="#3D3D95" stroke="#ffffff" stroke-width="1.5"/>
+          <text x="194" y="338" fill="#fff" font-size="14.5" font-weight="900" text-anchor="middle">原則固定費なし・完全成果報酬型モデル</text>
+          <path d="M364 221 L390 221" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="4 4"/>
+          <path d="M570 221 L596 221" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="4 4"/>
+          <rect x="390" y="126" width="180" height="190" rx="18" fill="#3D3D95" stroke="#ffffff" stroke-width="2.5"/>
+          ${SVG_CENTER_VERTICAL_LOGO(480, 172, 208)}
+          <rect x="404" y="252" width="152" height="44" rx="8" fill="rgba(255,255,255,0.14)"/>
+          <text x="480" y="271" fill="#fff" font-size="10.5" font-weight="800" text-anchor="middle">日本と世界をつなぐ</text>
+          <text x="480" y="287" fill="#E5E7FF" font-size="9.5" font-weight="700" text-anchor="middle">BizDev Matching Hub</text>
+          <rect x="596" y="70" width="340" height="302" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="616" y="86" width="154" height="22" rx="5" fill="#ffffff"/>
+          <text x="693" y="101" fill="#3D3D95" font-size="10.5" font-weight="900" text-anchor="middle">海外パブリッシャー向け</text>
+          <text x="616" y="130" fill="#fff" font-size="19" font-weight="900">Full Japan Desk</text>
+          <text x="616" y="152" fill="#E5E7FF" font-size="11">日本のエンタメ領域における「外部の日本BD支社」</text>
+          <rect x="616" y="166" width="300" height="132" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.15)"/>
+          <text x="630" y="192" fill="#fff" font-size="11.5" font-weight="800">✓ 日本市場トレンド・本社向け多言語レポート</text>
+          <text x="630" y="220" fill="#fff" font-size="11.5" font-weight="800">✓ 優良スタジオ探索・開発空きライン情報共有</text>
+          <text x="630" y="248" fill="#fff" font-size="11.5" font-weight="800">✓ 日本語BD窓口・商談アレンジ・ローカライズ</text>
+          <text x="630" y="276" fill="#fff" font-size="11.5" font-weight="800">✓ 国内有力ゲームメディア連携・PR記事発信</text>
+          <rect x="616" y="310" width="300" height="46" rx="8" fill="#3D3D95" stroke="#ffffff" stroke-width="1.5"/>
+          <text x="766" y="338" fill="#fff" font-size="14" font-weight="900" text-anchor="middle">月次 ／ 中長期 ／ 年間プラン（PR特典付）</text>
+        </svg>`,
+        2: `<svg viewBox="0 0 960 390" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter','Noto Sans JP',sans-serif;">
+          <rect width="960" height="390" rx="12" fill="#23235E"/>
+          <line x1="0" y1="54" x2="960" y2="54" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+          <rect x="24" y="13" width="155" height="28" rx="14" fill="#3D3D95" stroke="rgba(255,255,255,0.4)"/>
+          <text x="101" y="31" fill="#fff" font-size="10" font-weight="800" text-anchor="middle">02 / OPTIMIZATION</text>
+          <text x="194" y="33" fill="#fff" font-size="17" font-weight="900">リソース・収益最適化｜開発体制・インフラ・決済の見直し</text>
+          ${SVG_LOGO_TOP_RIGHT}
+          <rect x="24" y="70" width="290" height="300" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="137" y="88" width="64" height="44" rx="10" fill="#3D3D95" stroke="#fff" stroke-width="1.5"/>
+          <circle cx="169" cy="103" r="5" fill="#fff"/>
+          <path d="M157 118 C157 112, 181 112, 181 118" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <text x="169" y="156" fill="#fff" font-size="18" font-weight="900" text-anchor="middle">開発人材の接続 (SES)</text>
+          <text x="169" y="176" fill="#E5E7FF" font-size="11" font-weight="700" text-anchor="middle">モバイル ／ コンソール案件対応</text>
+          <rect x="44" y="192" width="250" height="36" rx="8" fill="#3D3D95" stroke="#fff" stroke-width="1.2"/>
+          <text x="169" y="215" fill="#fff" font-size="12" font-weight="900" text-anchor="middle">完全成果報酬型で即戦力を接続</text>
+          <text x="44" y="256" fill="#fff" font-size="11.5" font-weight="700">✓ 開発・運営フェーズに応じた増員</text>
+          <text x="44" y="286" fill="#fff" font-size="11.5" font-weight="700">✓ 企画・エンジニア・デザイナー対応</text>
+          <text x="44" y="316" fill="#fff" font-size="11.5" font-weight="700">✓ 固定採用リスクを抑えてライン強化</text>
+          <rect x="335" y="70" width="290" height="300" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="448" y="88" width="64" height="44" rx="10" fill="#3D3D95" stroke="#fff" stroke-width="1.5"/>
+          <rect x="464" y="98" width="32" height="9" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+          <rect x="464" y="111" width="32" height="9" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+          <text x="480" y="156" fill="#fff" font-size="18" font-weight="900" text-anchor="middle">インフラ・クラウド最適化</text>
+          <text x="480" y="176" fill="#E5E7FF" font-size="11" font-weight="700" text-anchor="middle">主要クラウド・サーバー環境の無料診断</text>
+          <rect x="355" y="192" width="250" height="76" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
+          <rect x="385" y="204" width="48" height="46" rx="4" fill="rgba(255,255,255,0.25)"/>
+          <text x="409" y="232" fill="#fff" font-size="9.5" font-weight="800" text-anchor="middle">現状</text>
+          <text x="468" y="234" fill="#fff" font-size="18" font-weight="900" text-anchor="middle">➔</text>
+          <rect x="502" y="224" width="48" height="26" rx="4" fill="#ffffff"/>
+          <text x="526" y="216" fill="#fff" font-size="10" font-weight="900" text-anchor="middle">大幅圧縮!</text>
+          <text x="526" y="241" fill="#3D3D95" font-size="9.5" font-weight="900" text-anchor="middle">最適化</text>
+          <text x="355" y="296" fill="#fff" font-size="11.5" font-weight="700">✓ 利用状況の無料診断・コスト比較</text>
+          <text x="355" y="324" fill="#fff" font-size="11.5" font-weight="700">✓ 性能を維持したまま大幅な削減を実現</text>
+          <rect x="646" y="70" width="290" height="300" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="759" y="88" width="64" height="44" rx="10" fill="#3D3D95" stroke="#fff" stroke-width="1.5"/>
+          <rect x="773" y="99" width="36" height="22" rx="3" fill="none" stroke="#fff" stroke-width="1.8"/>
+          <line x1="773" y1="106" x2="809" y2="106" stroke="#fff" stroke-width="1.8"/>
+          <text x="791" y="156" fill="#fff" font-size="18" font-weight="900" text-anchor="middle">アプリ外決済の導入支援</text>
+          <text x="791" y="176" fill="#E5E7FF" font-size="11" font-weight="700" text-anchor="middle">手数料負担の軽減・タイトル利益率の改善</text>
+          <rect x="666" y="192" width="250" height="36" rx="8" fill="#3D3D95" stroke="#fff" stroke-width="1.2"/>
+          <text x="791" y="215" fill="#fff" font-size="11.5" font-weight="900" text-anchor="middle">規模に応じた特別導入支援金機会あり</text>
+          <text x="666" y="256" fill="#fff" font-size="11.5" font-weight="700">✓ 国内外の有力決済サービスを厳選比較</text>
+          <text x="666" y="286" fill="#fff" font-size="11.5" font-weight="700">✓ Web課金・外部EC構築までトータル提案</text>
+          <text x="666" y="316" fill="#fff" font-size="11.5" font-weight="700">✓ 既存運営タイトルの利益率を直結改善</text>
+        </svg>`,
+        3: `<svg viewBox="0 0 960 390" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter','Noto Sans JP',sans-serif;">
+          <rect width="960" height="390" rx="12" fill="#23235E"/>
+          <line x1="0" y1="54" x2="960" y2="54" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+          <rect x="24" y="13" width="155" height="28" rx="14" fill="#3D3D95" stroke="rgba(255,255,255,0.4)"/>
+          <text x="101" y="31" fill="#fff" font-size="10" font-weight="800" text-anchor="middle">03 / CO-CREATION</text>
+          <text x="194" y="33" fill="#fff" font-size="17" font-weight="900">新規事業共創｜新しい技術で新しい市場開拓</text>
+          ${SVG_LOGO_TOP_RIGHT}
+          <rect x="28" y="68" width="270" height="166" rx="14" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <circle cx="163" cy="100" r="18" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+          <path d="M163 90 C158 90, 155 94, 155 98 C155 102, 157 104, 159 106 L167 106 C169 104, 171 102, 171 98 C171 94, 168 90, 163 90 Z" fill="none" stroke="#fff" stroke-width="1.8"/>
+          <text x="163" y="140" fill="#fff" font-size="18" font-weight="900" text-anchor="middle">企業・IPホルダー</text>
+          <text x="163" y="160" fill="#E5E7FF" font-size="11" font-weight="700" text-anchor="middle">構想 ・ 保有IP ・ 事業課題</text>
+          <text x="163" y="184" fill="#E5E7FF" font-size="10.5" text-anchor="middle">・新しいファン層や市場を開拓したい</text>
+          <text x="163" y="202" fill="#E5E7FF" font-size="10.5" text-anchor="middle">・新技術で次世代の収益柱をつくりたい</text>
+          <path d="M306 151 L364 151" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="5 4"/>
+          <rect x="370" y="64" width="220" height="174" rx="18" fill="#3D3D95" stroke="#ffffff" stroke-width="2.5"/>
+          ${SVG_CENTER_VERTICAL_LOGO(480, 108, 142)}
+          <rect x="388" y="184" width="184" height="42" rx="8" fill="rgba(255,255,255,0.14)"/>
+          <text x="480" y="202" fill="#fff" font-size="10.5" font-weight="800" text-anchor="middle">企画・座組設計・チーム組成</text>
+          <text x="480" y="218" fill="#E5E7FF" font-size="10" font-weight="700" text-anchor="middle">パートナー接続・事業化伴走</text>
+          <path d="M596 151 L654 151" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="5 4"/>
+          <rect x="662" y="68" width="270" height="166" rx="14" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <g transform="translate(756, 82)">
+            <polygon points="18,4 34,12 34,28 18,36 2,28 2,12" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <polyline points="2,12 18,20 34,12" fill="none" stroke="#fff" stroke-width="1.5"/>
+            <line x1="18" y1="20" x2="18" y2="36" stroke="#fff" stroke-width="1.5"/>
+            <rect x="46" y="6" width="28" height="28" rx="6" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <text x="60" y="24" fill="#fff" font-size="11" font-weight="900" text-anchor="middle">AI</text>
+          </g>
+          <text x="797" y="140" fill="#fff" font-size="18" font-weight="900" text-anchor="middle">専門開発パートナー</text>
+          <text x="797" y="160" fill="#fff" font-size="11" font-weight="800" text-anchor="middle">新技術 ・ 生成AI ・ 次世代ゲーム開発</text>
+          <text x="797" y="184" fill="#E5E7FF" font-size="10.5" text-anchor="middle">・2D/3Dゲーム体験の高速プロトタイプ</text>
+          <text x="797" y="202" fill="#E5E7FF" font-size="10.5" text-anchor="middle">・新技術を活用したサービス実装力</text>
+          <rect x="28" y="252" width="288" height="118" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="48" y="266" width="70" height="20" rx="5" fill="#ffffff"/>
+          <text x="83" y="280" fill="#3D3D95" font-size="10" font-weight="900" text-anchor="middle">STEP 01</text>
+          <text x="48" y="310" fill="#fff" font-size="16" font-weight="900">企画・可能性の整理</text>
+          <text x="48" y="332" fill="#E5E7FF" font-size="11">目的・ターゲット・活用技術を検討し、</text>
+          <text x="48" y="350" fill="#E5E7FF" font-size="11">新しい市場開拓の筋道と座組を設計</text>
+          <rect x="336" y="252" width="288" height="118" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="356" y="266" width="70" height="20" rx="5" fill="#ffffff"/>
+          <text x="391" y="280" fill="#3D3D95" font-size="10" font-weight="900" text-anchor="middle">STEP 02</text>
+          <text x="356" y="310" fill="#fff" font-size="16" font-weight="900">チーム組成・実証 (PoC)</text>
+          <text x="356" y="332" fill="#E5E7FF" font-size="11">強みを持つ専門開発スタジオと連携し、</text>
+          <text x="356" y="350" fill="#E5E7FF" font-size="11">小さく試して市場価値を検証</text>
+          <rect x="644" y="252" width="288" height="118" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="664" y="266" width="70" height="20" rx="5" fill="#ffffff"/>
+          <text x="699" y="280" fill="#3D3D95" font-size="10" font-weight="900" text-anchor="middle">STEP 03</text>
+          <text x="664" y="310" fill="#fff" font-size="16" font-weight="900">事業化・収益モデル設計</text>
+          <text x="664" y="332" fill="#E5E7FF" font-size="11">提供方法・マネタイズ・展開方針を整え、</text>
+          <text x="664" y="350" fill="#E5E7FF" font-size="11">継続的な成長事業へと育成</text>
+        </svg>`,
+        4: `<svg viewBox="0 0 960 390" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter','Noto Sans JP',sans-serif;">
+          <rect width="960" height="390" rx="12" fill="#23235E"/>
+          <line x1="0" y1="54" x2="960" y2="54" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+          <rect x="24" y="13" width="155" height="28" rx="14" fill="#3D3D95" stroke="rgba(255,255,255,0.4)"/>
+          <text x="101" y="31" fill="#fff" font-size="10" font-weight="800" text-anchor="middle">04 / OTHER ADVISORY</text>
+          <text x="194" y="33" fill="#fff" font-size="17" font-weight="900">その他のご相談｜経営・事業成長を支える専門アドバイザリー領域</text>
+          ${SVG_LOGO_TOP_RIGHT}
+          <rect x="28" y="74" width="214" height="292" rx="14" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <g transform="translate(95, 96)">
+            <rect width="80" height="62" rx="14" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <circle cx="31" cy="31" r="13" fill="none" stroke="#fff" stroke-width="2.2"/>
+            <circle cx="49" cy="31" r="13" fill="none" stroke="#fff" stroke-width="2.2"/>
+          </g>
+          <text x="48" y="186" fill="#E5E7FF" font-size="10.5" font-weight="900">01 / M&amp;A ADVISORY</text>
+          <text x="48" y="214" fill="#fff" font-size="18.5" font-weight="900">M&amp;A・出資支援</text>
+          <line x1="48" y1="230" x2="222" y2="230" stroke="rgba(255,255,255,0.18)"/>
+          <text x="48" y="256" fill="#E5E7FF" font-size="11.5">売却・買収・資本業務提携など</text>
+          <text x="48" y="278" fill="#E5E7FF" font-size="11.5">初期検討フェーズから</text>
+          <text x="48" y="300" fill="#E5E7FF" font-size="11.5">マッチング・実行まで伴走支援</text>
+          <rect x="258" y="74" width="214" height="292" rx="14" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <g transform="translate(325, 96)">
+            <rect width="80" height="62" rx="14" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <polyline points="20,42 34,30 44,36 60,18" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <polyline points="48,18 60,18 60,30" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <text x="278" y="186" fill="#E5E7FF" font-size="10.5" font-weight="900">02 / B2B SALES</text>
+          <text x="278" y="214" fill="#fff" font-size="17" font-weight="900">ソリューション営業代行</text>
+          <line x1="278" y1="230" x2="452" y2="230" stroke="rgba(255,255,255,0.18)"/>
+          <text x="278" y="256" fill="#E5E7FF" font-size="11.5">ゲーム・エンタメ業界向け</text>
+          <text x="278" y="278" fill="#E5E7FF" font-size="11.5">開発ツールや各種B2Bサービスの</text>
+          <text x="278" y="300" fill="#E5E7FF" font-size="11.5">販路開拓・キーマン接続を代行</text>
+          <rect x="488" y="74" width="214" height="292" rx="14" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <g transform="translate(555, 96)">
+            <rect width="80" height="62" rx="14" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <circle cx="36" cy="25" r="6.5" fill="none" stroke="#fff" stroke-width="2.2"/>
+            <path d="M22 42 C22 34, 50 34, 50 42" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="54" y1="20" x2="62" y2="20" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="58" y1="16" x2="58" y2="24" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+          </g>
+          <text x="508" y="186" fill="#E5E7FF" font-size="10.5" font-weight="900">03 / RECRUITING</text>
+          <text x="508" y="214" fill="#fff" font-size="18.5" font-weight="900">業界特化型 求人支援</text>
+          <line x1="508" y1="230" x2="682" y2="230" stroke="rgba(255,255,255,0.18)"/>
+          <text x="508" y="256" fill="#E5E7FF" font-size="11.5">初期掲載コストを抑えて活用できる</text>
+          <text x="508" y="278" fill="#E5E7FF" font-size="11.5">ゲーム・エンタメ業界特化型の</text>
+          <text x="508" y="300" fill="#E5E7FF" font-size="11.5">採用サービスをご紹介</text>
+          <rect x="718" y="74" width="214" height="292" rx="14" fill="#2D2D75" stroke="#ffffff" stroke-width="1.8"/>
+          <g transform="translate(785, 96)">
+            <rect width="80" height="62" rx="14" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <polygon points="28,16 56,24 28,32" fill="#fff"/>
+            <line x1="28" y1="16" x2="28" y2="46" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+          <text x="738" y="186" fill="#fff" font-size="10.5" font-weight="900">04 / EXECUTIVE</text>
+          <text x="738" y="214" fill="#fff" font-size="18.5" font-weight="900">顧問・事業戦略支援</text>
+          <line x1="738" y1="230" x2="912" y2="230" stroke="rgba(255,255,255,0.18)"/>
+          <text x="738" y="256" fill="#E5E7FF" font-size="11.5">経営・アライアンスの継続壁打ち</text>
+          <text x="738" y="278" fill="#E5E7FF" font-size="11.5">事業開発のハンズオン伴走</text>
+          <rect x="738" y="312" width="174" height="28" rx="6" fill="#ffffff"/>
+          <text x="825" y="330" fill="#3D3D95" font-size="11" font-weight="900" text-anchor="middle">※品質維持のため社数限定</text>
+        </svg>`
+      },
+      en: {
+        1: `<svg viewBox="0 0 960 390" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter',sans-serif;">
+          <rect width="960" height="390" rx="12" fill="#23235E"/>
+          <line x1="0" y1="54" x2="960" y2="54" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+          <rect x="24" y="13" width="155" height="28" rx="14" fill="#3D3D95" stroke="rgba(255,255,255,0.4)"/>
+          <text x="101" y="31" fill="#fff" font-size="10" font-weight="800" text-anchor="middle">01 / GLOBAL BIZDEV</text>
+          <text x="194" y="33" fill="#fff" font-size="17" font-weight="900">Cross-Border BizDev | Developer ⇔ Publisher Matching</text>
+          ${SVG_LOGO_TOP_RIGHT}
+          <rect x="24" y="70" width="340" height="302" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="44" y="86" width="150" height="22" rx="5" fill="#ffffff"/>
+          <text x="119" y="101" fill="#3D3D95" font-size="10" font-weight="900" text-anchor="middle">FOR GAME STUDIOS</text>
+          <text x="44" y="130" fill="#fff" font-size="19" font-weight="900">Global Publisher Access</text>
+          <text x="44" y="152" fill="#E5E7FF" font-size="11">Direct access to NA &amp; KR publishers and project funding</text>
+          <rect x="44" y="166" width="300" height="132" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.15)"/>
+          <text x="58" y="192" fill="#fff" font-size="11.5" font-weight="700">✓ Target Publisher &amp; Investor Sourcing</text>
+          <text x="58" y="220" fill="#fff" font-size="11.5" font-weight="700">✓ Pitch Deck Review &amp; Positioning</text>
+          <text x="58" y="248" fill="#fff" font-size="11.5" font-weight="700">✓ Feedback via Local Native Partners</text>
+          <text x="58" y="276" fill="#fff" font-size="11.5" font-weight="700">✓ Meeting Arrangement &amp; Deal Closing</text>
+          <rect x="44" y="310" width="300" height="46" rx="8" fill="#3D3D95" stroke="#ffffff" stroke-width="1.5"/>
+          <text x="194" y="338" fill="#fff" font-size="13.5" font-weight="900" text-anchor="middle">Contingency / Performance-Based Model</text>
+          <path d="M364 221 L390 221" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="4 4"/>
+          <path d="M570 221 L596 221" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="4 4"/>
+          <rect x="390" y="126" width="180" height="190" rx="18" fill="#3D3D95" stroke="#ffffff" stroke-width="2.5"/>
+          ${SVG_CENTER_VERTICAL_LOGO(480, 172, 208)}
+          <rect x="404" y="252" width="152" height="44" rx="8" fill="rgba(255,255,255,0.14)"/>
+          <text x="480" y="271" fill="#fff" font-size="10.5" font-weight="800" text-anchor="middle">Connecting JP &amp; Global</text>
+          <text x="480" y="287" fill="#E5E7FF" font-size="9.5" font-weight="700" text-anchor="middle">BizDev Matching Hub</text>
+          <rect x="596" y="70" width="340" height="302" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="616" y="86" width="174" height="22" rx="5" fill="#ffffff"/>
+          <text x="703" y="101" fill="#3D3D95" font-size="10" font-weight="900" text-anchor="middle">FOR GLOBAL PUBLISHERS</text>
+          <text x="616" y="130" fill="#fff" font-size="19" font-weight="900">Full Japan Desk</text>
+          <text x="616" y="152" fill="#E5E7FF" font-size="11">Your external Japan BD branch across Games, Anime &amp; IP</text>
+          <rect x="616" y="166" width="300" height="132" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.15)"/>
+          <text x="630" y="192" fill="#fff" font-size="11.5" font-weight="700">✓ Monthly Japan Market &amp; IP Intelligence</text>
+          <text x="630" y="220" fill="#fff" font-size="11.5" font-weight="700">✓ Studio Sourcing &amp; Available Dev Lines</text>
+          <text x="630" y="248" fill="#fff" font-size="11.5" font-weight="700">✓ Bilingual BD Representation &amp; Meetings</text>
+          <text x="630" y="276" fill="#fff" font-size="11.5" font-weight="700">✓ PR &amp; Media Exposure in Japanese Media</text>
+          <rect x="616" y="310" width="300" height="46" rx="8" fill="#3D3D95" stroke="#ffffff" stroke-width="1.5"/>
+          <text x="766" y="338" fill="#fff" font-size="13.5" font-weight="900" text-anchor="middle">Monthly / Multi-Month / Annual Retainer</text>
+        </svg>`,
+        2: `<svg viewBox="0 0 960 390" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter',sans-serif;">
+          <rect width="960" height="390" rx="12" fill="#23235E"/>
+          <line x1="0" y1="54" x2="960" y2="54" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+          <rect x="24" y="13" width="155" height="28" rx="14" fill="#3D3D95" stroke="rgba(255,255,255,0.4)"/>
+          <text x="101" y="31" fill="#fff" font-size="10" font-weight="800" text-anchor="middle">02 / OPTIMIZATION</text>
+          <text x="194" y="33" fill="#fff" font-size="17" font-weight="900">Resource &amp; Profit Optimization | Talent, Cloud &amp; Payments</text>
+          ${SVG_LOGO_TOP_RIGHT}
+          <rect x="24" y="70" width="290" height="300" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="137" y="88" width="64" height="44" rx="10" fill="#3D3D95" stroke="#fff" stroke-width="1.5"/>
+          <circle cx="169" cy="103" r="5" fill="#fff"/>
+          <path d="M157 118 C157 112, 181 112, 181 118" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <text x="169" y="156" fill="#fff" font-size="17.5" font-weight="900" text-anchor="middle">Dev Talent Matching (SES)</text>
+          <text x="169" y="176" fill="#E5E7FF" font-size="11" font-weight="700" text-anchor="middle">Mobile &amp; Console Game Development</text>
+          <rect x="44" y="192" width="250" height="36" rx="8" fill="#3D3D95" stroke="#fff" stroke-width="1.2"/>
+          <text x="169" y="215" fill="#fff" font-size="11.5" font-weight="900" text-anchor="middle">Contingency-Based Staffing</text>
+          <text x="44" y="256" fill="#fff" font-size="11.5" font-weight="700">✓ Flexible Scaling for Dev &amp; Live-Ops</text>
+          <text x="44" y="286" fill="#fff" font-size="11.5" font-weight="700">✓ Planners, Engineers &amp; Designers</text>
+          <text x="44" y="316" fill="#fff" font-size="11.5" font-weight="700">✓ Zero Fixed Hiring Overhead Risk</text>
+          <rect x="335" y="70" width="290" height="300" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="448" y="88" width="64" height="44" rx="10" fill="#3D3D95" stroke="#fff" stroke-width="1.5"/>
+          <rect x="464" y="98" width="32" height="9" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+          <rect x="464" y="111" width="32" height="9" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+          <text x="480" y="156" fill="#fff" font-size="17.5" font-weight="900" text-anchor="middle">Cloud &amp; Infra Optimization</text>
+          <text x="480" y="176" fill="#E5E7FF" font-size="11" font-weight="700" text-anchor="middle">Free Diagnostics for Major Cloud Platforms</text>
+          <rect x="355" y="192" width="250" height="76" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
+          <rect x="385" y="204" width="48" height="46" rx="4" fill="rgba(255,255,255,0.25)"/>
+          <text x="409" y="232" fill="#fff" font-size="9.5" font-weight="800" text-anchor="middle">Current</text>
+          <text x="468" y="234" fill="#fff" font-size="18" font-weight="900" text-anchor="middle">➔</text>
+          <rect x="502" y="224" width="48" height="26" rx="4" fill="#ffffff"/>
+          <text x="526" y="216" fill="#fff" font-size="10" font-weight="900" text-anchor="middle">Reduced!</text>
+          <text x="526" y="241" fill="#3D3D95" font-size="9" font-weight="900" text-anchor="middle">Optimized</text>
+          <text x="355" y="296" fill="#fff" font-size="11.5" font-weight="700">✓ Free Architecture &amp; Billing Review</text>
+          <text x="355" y="324" fill="#fff" font-size="11.5" font-weight="700">✓ Significant Server Cost Reduction</text>
+          <rect x="646" y="70" width="290" height="300" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="759" y="88" width="64" height="44" rx="10" fill="#3D3D95" stroke="#fff" stroke-width="1.5"/>
+          <rect x="773" y="99" width="36" height="22" rx="3" fill="none" stroke="#fff" stroke-width="1.8"/>
+          <line x1="773" y1="106" x2="809" y2="106" stroke="#fff" stroke-width="1.8"/>
+          <text x="791" y="156" fill="#fff" font-size="17.5" font-weight="900" text-anchor="middle">Out-of-App Payments</text>
+          <text x="791" y="176" fill="#E5E7FF" font-size="11" font-weight="700" text-anchor="middle">Lower Fees &amp; Higher Operating Margins</text>
+          <rect x="666" y="192" width="250" height="36" rx="8" fill="#3D3D95" stroke="#fff" stroke-width="1.2"/>
+          <text x="791" y="215" fill="#fff" font-size="11.5" font-weight="900" text-anchor="middle">Implementation Incentives Available</text>
+          <text x="666" y="256" fill="#fff" font-size="11.5" font-weight="700">✓ Curated Low-Fee Payment Providers</text>
+          <text x="666" y="286" fill="#fff" font-size="11.5" font-weight="700">✓ Web Shop &amp; External Billing Setup</text>
+          <text x="666" y="316" fill="#fff" font-size="11.5" font-weight="700">✓ Direct Boost to Title Profitability</text>
+        </svg>`,
+        3: `<svg viewBox="0 0 960 390" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter',sans-serif;">
+          <rect width="960" height="390" rx="12" fill="#23235E"/>
+          <line x1="0" y1="54" x2="960" y2="54" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+          <rect x="24" y="13" width="155" height="28" rx="14" fill="#3D3D95" stroke="rgba(255,255,255,0.4)"/>
+          <text x="101" y="31" fill="#fff" font-size="10" font-weight="800" text-anchor="middle">03 / CO-CREATION</text>
+          <text x="194" y="33" fill="#fff" font-size="17" font-weight="900">New Business Co-Creation | New Tech, New Markets</text>
+          ${SVG_LOGO_TOP_RIGHT}
+          <rect x="28" y="68" width="270" height="166" rx="14" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <circle cx="163" cy="100" r="18" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+          <path d="M163 90 C158 90, 155 94, 155 98 C155 102, 157 104, 159 106 L167 106 C169 104, 171 102, 171 98 C171 94, 168 90, 163 90 Z" fill="none" stroke="#fff" stroke-width="1.8"/>
+          <text x="163" y="140" fill="#fff" font-size="17.5" font-weight="900" text-anchor="middle">Enterprises &amp; IP Holders</text>
+          <text x="163" y="160" fill="#E5E7FF" font-size="11" font-weight="700" text-anchor="middle">Concepts ・ IPs ・ Business Goals</text>
+          <text x="163" y="184" fill="#E5E7FF" font-size="10.5" text-anchor="middle">・Expand into new audiences &amp; markets</text>
+          <text x="163" y="202" fill="#E5E7FF" font-size="10.5" text-anchor="middle">・Build next-gen revenue pillars</text>
+          <path d="M306 151 L364 151" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="5 4"/>
+          <rect x="370" y="64" width="220" height="174" rx="18" fill="#3D3D95" stroke="#ffffff" stroke-width="2.5"/>
+          ${SVG_CENTER_VERTICAL_LOGO(480, 108, 142)}
+          <rect x="388" y="184" width="184" height="42" rx="8" fill="rgba(255,255,255,0.14)"/>
+          <text x="480" y="202" fill="#fff" font-size="10.5" font-weight="800" text-anchor="middle">Concept &amp; Deal Structuring</text>
+          <text x="480" y="218" fill="#E5E7FF" font-size="10" font-weight="700" text-anchor="middle">Partner Matching &amp; Execution</text>
+          <path d="M596 151 L654 151" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="5 4"/>
+          <rect x="662" y="68" width="270" height="166" rx="14" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <g transform="translate(756, 82)">
+            <polygon points="18,4 34,12 34,28 18,36 2,28 2,12" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <polyline points="2,12 18,20 34,12" fill="none" stroke="#fff" stroke-width="1.5"/>
+            <line x1="18" y1="20" x2="18" y2="36" stroke="#fff" stroke-width="1.5"/>
+            <rect x="46" y="6" width="28" height="28" rx="6" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <text x="60" y="24" fill="#fff" font-size="11" font-weight="900" text-anchor="middle">AI</text>
+          </g>
+          <text x="797" y="140" fill="#fff" font-size="17.5" font-weight="900" text-anchor="middle">Specialized Dev Partners</text>
+          <text x="797" y="160" fill="#fff" font-size="11" font-weight="800" text-anchor="middle">Emerging Tech ・ Generative AI ・ Next-Gen Dev</text>
+          <text x="797" y="184" fill="#E5E7FF" font-size="10.5" text-anchor="middle">・Rapid 2D/3D Game Prototyping</text>
+          <text x="797" y="202" fill="#E5E7FF" font-size="10.5" text-anchor="middle">・New Tech Service Implementation</text>
+          <rect x="28" y="252" width="288" height="118" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="48" y="266" width="70" height="20" rx="5" fill="#ffffff"/>
+          <text x="83" y="280" fill="#3D3D95" font-size="10" font-weight="900" text-anchor="middle">STEP 01</text>
+          <text x="48" y="310" fill="#fff" font-size="16" font-weight="900">Concept &amp; Feasibility</text>
+          <text x="48" y="332" fill="#E5E7FF" font-size="11">Define target audience, tech stack,</text>
+          <text x="48" y="350" fill="#E5E7FF" font-size="11">and optimal project structure</text>
+          <rect x="336" y="252" width="288" height="118" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="356" y="266" width="70" height="20" rx="5" fill="#ffffff"/>
+          <text x="391" y="280" fill="#3D3D95" font-size="10" font-weight="900" text-anchor="middle">STEP 02</text>
+          <text x="356" y="310" fill="#fff" font-size="16" font-weight="900">Team Formation &amp; PoC</text>
+          <text x="356" y="332" fill="#E5E7FF" font-size="11">Build agile teams with specialized studios</text>
+          <text x="356" y="350" fill="#E5E7FF" font-size="11">to validate market value quickly</text>
+          <rect x="644" y="252" width="288" height="118" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="664" y="266" width="70" height="20" rx="5" fill="#ffffff"/>
+          <text x="699" y="280" fill="#3D3D95" font-size="10" font-weight="900" text-anchor="middle">STEP 03</text>
+          <text x="664" y="310" fill="#fff" font-size="16" font-weight="900">Commercialization</text>
+          <text x="664" y="332" fill="#E5E7FF" font-size="11">Establish monetization models and</text>
+          <text x="664" y="350" fill="#E5E7FF" font-size="11">scale into sustainable businesses</text>
+        </svg>`,
+        4: `<svg viewBox="0 0 960 390" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter',sans-serif;">
+          <rect width="960" height="390" rx="12" fill="#23235E"/>
+          <line x1="0" y1="54" x2="960" y2="54" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+          <rect x="24" y="13" width="155" height="28" rx="14" fill="#3D3D95" stroke="rgba(255,255,255,0.4)"/>
+          <text x="101" y="31" fill="#fff" font-size="10" font-weight="800" text-anchor="middle">04 / OTHER ADVISORY</text>
+          <text x="194" y="33" fill="#fff" font-size="17" font-weight="900">Specialized Advisory Services for Corporate Growth</text>
+          ${SVG_LOGO_TOP_RIGHT}
+          <rect x="28" y="74" width="214" height="292" rx="14" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <g transform="translate(95, 96)">
+            <rect width="80" height="62" rx="14" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <circle cx="31" cy="31" r="13" fill="none" stroke="#fff" stroke-width="2.2"/>
+            <circle cx="49" cy="31" r="13" fill="none" stroke="#fff" stroke-width="2.2"/>
+          </g>
+          <text x="48" y="186" fill="#E5E7FF" font-size="10.5" font-weight="900">01 / M&amp;A ADVISORY</text>
+          <text x="48" y="214" fill="#fff" font-size="17.5" font-weight="900">M&amp;A &amp; Investment</text>
+          <line x1="48" y1="230" x2="222" y2="230" stroke="rgba(255,255,255,0.18)"/>
+          <text x="48" y="256" fill="#E5E7FF" font-size="11.5">End-to-end support for</text>
+          <text x="48" y="278" fill="#E5E7FF" font-size="11.5">acquisitions, divestitures,</text>
+          <text x="48" y="300" fill="#E5E7FF" font-size="11.5">and capital alliances</text>
+          <rect x="258" y="74" width="214" height="292" rx="14" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <g transform="translate(325, 96)">
+            <rect width="80" height="62" rx="14" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <polyline points="20,42 34,30 44,36 60,18" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <polyline points="48,18 60,18 60,30" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <text x="278" y="186" fill="#E5E7FF" font-size="10.5" font-weight="900">02 / B2B SALES</text>
+          <text x="278" y="214" fill="#fff" font-size="17.5" font-weight="900">B2B Sales Agency</text>
+          <line x1="278" y1="230" x2="452" y2="230" stroke="rgba(255,255,255,0.18)"/>
+          <text x="278" y="256" fill="#E5E7FF" font-size="11.5">Outbound sales &amp; business</text>
+          <text x="278" y="278" fill="#E5E7FF" font-size="11.5">development for gaming tools</text>
+          <text x="278" y="300" fill="#E5E7FF" font-size="11.5">and B2B solutions</text>
+          <rect x="488" y="74" width="214" height="292" rx="14" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <g transform="translate(555, 96)">
+            <rect width="80" height="62" rx="14" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <circle cx="36" cy="25" r="6.5" fill="none" stroke="#fff" stroke-width="2.2"/>
+            <path d="M22 42 C22 34, 50 34, 50 42" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="54" y1="20" x2="62" y2="20" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="58" y1="16" x2="58" y2="24" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+          </g>
+          <text x="508" y="186" fill="#E5E7FF" font-size="10.5" font-weight="900">03 / RECRUITING</text>
+          <text x="508" y="214" fill="#fff" font-size="17.5" font-weight="900">Industry Recruiting</text>
+          <line x1="508" y1="230" x2="682" y2="230" stroke="rgba(255,255,255,0.18)"/>
+          <text x="508" y="256" fill="#E5E7FF" font-size="11.5">Cost-effective recruitment</text>
+          <text x="508" y="278" fill="#E5E7FF" font-size="11.5">platforms specialized for the</text>
+          <text x="508" y="300" fill="#E5E7FF" font-size="11.5">game &amp; entertainment sector</text>
+          <rect x="718" y="74" width="214" height="292" rx="14" fill="#2D2D75" stroke="#ffffff" stroke-width="1.8"/>
+          <g transform="translate(785, 96)">
+            <rect width="80" height="62" rx="14" fill="#3D3D95" stroke="#fff" stroke-width="1.8"/>
+            <polygon points="28,16 56,24 28,32" fill="#fff"/>
+            <line x1="28" y1="16" x2="28" y2="46" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+          <text x="738" y="186" fill="#fff" font-size="10.5" font-weight="900">04 / EXECUTIVE</text>
+          <text x="738" y="214" fill="#fff" font-size="17.5" font-weight="900">Executive Advisory</text>
+          <line x1="738" y1="230" x2="912" y2="230" stroke="rgba(255,255,255,0.18)"/>
+          <text x="738" y="256" fill="#E5E7FF" font-size="11.5">Ongoing strategic consulting</text>
+          <text x="738" y="278" fill="#E5E7FF" font-size="11.5">and hands-on BizDev support</text>
+          <rect x="738" y="312" width="174" height="28" rx="6" fill="#ffffff"/>
+          <text x="825" y="330" fill="#3D3D95" font-size="10.5" font-weight="900" text-anchor="middle">*Limited Availability</text>
+        </svg>`
+      }
+    };
+
+    // スマホ専用モーダルSVG（縦型 420x490）
+    const MODAL_SVGS_MOBILE = {
+      ja: {
+        1: `<svg viewBox="0 0 420 490" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter','Noto Sans JP',sans-serif;">
+          <rect width="420" height="490" rx="12" fill="#23235E"/>
+          <rect x="14" y="14" width="392" height="176" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="26" y="26" width="140" height="24" rx="5" fill="#ffffff"/>
+          <text x="96" y="42" fill="#3D3D95" font-size="11.5" font-weight="900" text-anchor="middle">国内デベロッパー向け</text>
+          <text x="176" y="43" fill="#fff" font-size="16.5" font-weight="900">Global Publisher Access</text>
+          <text x="26" y="74" fill="#fff" font-size="13.5" font-weight="700">✓ 北米・韓国の有力Publisher・資金調達先を開拓</text>
+          <text x="26" y="100" fill="#fff" font-size="13.5" font-weight="700">✓ 企画整理・ピッチ資料レビュー・現地視点FB</text>
+          <text x="26" y="126" fill="#fff" font-size="13.5" font-weight="700">✓ 商談設定・同席・契約成約まで一貫伴走</text>
+          <rect x="26" y="142" width="368" height="36" rx="6" fill="#3D3D95" stroke="#ffffff" stroke-width="1.2"/>
+          <text x="210" y="165" fill="#fff" font-size="13.5" font-weight="900" text-anchor="middle">原則固定費なし・完全成果報酬型モデル</text>
+
+          <rect x="14" y="204" width="392" height="72" rx="12" fill="#3D3D95" stroke="#ffffff" stroke-width="2"/>
+          ${SVG_LOGO_HORIZ(36, 222, 1.05)}
+          <text x="290" y="236" fill="#fff" font-size="13.5" font-weight="900" text-anchor="middle">⇅ 日本と世界をつなぐ</text>
+          <text x="290" y="256" fill="#E5E7FF" font-size="11.5" font-weight="700" text-anchor="middle">BizDev Matching Hub</text>
+
+          <rect x="14" y="290" width="392" height="186" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="26" y="302" width="152" height="24" rx="5" fill="#ffffff"/>
+          <text x="102" y="318" fill="#3D3D95" font-size="11.5" font-weight="900" text-anchor="middle">海外パブリッシャー向け</text>
+          <text x="188" y="319" fill="#fff" font-size="17" font-weight="900">Full Japan Desk</text>
+          <text x="26" y="350" fill="#fff" font-size="13.5" font-weight="700">✓ 日本市場トレンド・本社向け多言語レポート</text>
+          <text x="26" y="376" fill="#fff" font-size="13.5" font-weight="700">✓ 国内優良スタジオ探索・開発空きライン共有</text>
+          <text x="26" y="402" fill="#fff" font-size="13.5" font-weight="700">✓ 日本語BD窓口・商談アレンジ・有力メディアPR</text>
+          <rect x="26" y="424" width="368" height="38" rx="6" fill="#3D3D95" stroke="#ffffff" stroke-width="1.2"/>
+          <text x="210" y="448" fill="#fff" font-size="13.5" font-weight="900" text-anchor="middle">月次 ／ 中長期 ／ 年間プラン（PR特典付）</text>
+        </svg>`,
+
+        2: `<svg viewBox="0 0 420 490" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter','Noto Sans JP',sans-serif;">
+          <rect width="420" height="490" rx="12" fill="#23235E"/>
+          <rect x="14" y="14" width="392" height="142" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="26" y="26" width="54" height="24" rx="5" fill="#ffffff"/>
+          <text x="53" y="42" fill="#3D3D95" font-size="11.5" font-weight="900" text-anchor="middle">01. SES</text>
+          <text x="90" y="44" fill="#fff" font-size="17" font-weight="900">開発人材の接続（成果報酬型）</text>
+          <text x="26" y="74" fill="#fff" font-size="13.5" font-weight="700">✓ モバイル・コンソール案件の開発・運営増員</text>
+          <text x="26" y="100" fill="#fff" font-size="13.5" font-weight="700">✓ 企画・エンジニア・デザイナー等の即戦力接続</text>
+          <text x="26" y="126" fill="#E5E7FF" font-size="12.5" font-weight="600">→ 固定採用リスクを抑えて開発ラインを強化</text>
+
+          <rect x="14" y="172" width="392" height="142" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="26" y="184" width="70" height="24" rx="5" fill="#ffffff"/>
+          <text x="61" y="200" fill="#3D3D95" font-size="11.5" font-weight="900" text-anchor="middle">02. CLOUD</text>
+          <text x="106" y="202" fill="#fff" font-size="17" font-weight="900">インフラ・クラウド最適化</text>
+          <text x="26" y="232" fill="#fff" font-size="13.5" font-weight="700">✓ 主要クラウド・サーバー利用状況を無料診断</text>
+          <text x="26" y="258" fill="#fff" font-size="13.5" font-weight="700">✓ 性能を維持したまま大幅なコスト圧縮を実現</text>
+          <rect x="26" y="274" width="368" height="28" rx="5" fill="#3D3D95" stroke="#ffffff"/>
+          <text x="210" y="292" fill="#fff" font-size="12.5" font-weight="900" text-anchor="middle">現状コスト ➔ 診断・見直しで大幅削減！</text>
+
+          <rect x="14" y="330" width="392" height="146" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="26" y="342" width="60" height="24" rx="5" fill="#ffffff"/>
+          <text x="56" y="358" fill="#3D3D95" font-size="11.5" font-weight="900" text-anchor="middle">03. PAY</text>
+          <text x="96" y="360" fill="#fff" font-size="17" font-weight="900">アプリ外決済の導入支援</text>
+          <text x="26" y="390" fill="#fff" font-size="13.5" font-weight="700">✓ 国内外の低手数料な外部決済サービスを厳選紹介</text>
+          <text x="26" y="416" fill="#fff" font-size="13.5" font-weight="700">✓ Web課金・外部EC構築でタイトル利益率に直結</text>
+          <rect x="26" y="432" width="368" height="30" rx="5" fill="#3D3D95" stroke="#ffffff"/>
+          <text x="210" y="451" fill="#fff" font-size="12.5" font-weight="900" text-anchor="middle">規模に応じた特別導入インセンティブ機会あり</text>
+        </svg>`,
+
+        3: `<svg viewBox="0 0 420 490" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter','Noto Sans JP',sans-serif;">
+          <rect width="420" height="490" rx="12" fill="#23235E"/>
+          <rect x="14" y="14" width="188" height="118" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)"/>
+          <text x="108" y="42" fill="#E5E7FF" font-size="11" font-weight="800" text-anchor="middle">CLIENT / IP HOLDER</text>
+          <text x="108" y="68" fill="#fff" font-size="16.5" font-weight="900" text-anchor="middle">企業・IPホルダー</text>
+          <text x="108" y="94" fill="#E5E7FF" font-size="12" text-anchor="middle">構想・保有IP・事業課題</text>
+          <text x="108" y="114" fill="#E5E7FF" font-size="11.5" text-anchor="middle">新市場・ファン層の開拓</text>
+
+          <rect x="218" y="14" width="188" height="118" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)"/>
+          <text x="312" y="42" fill="#E5E7FF" font-size="11" font-weight="800" text-anchor="middle">DEV STUDIO</text>
+          <text x="312" y="68" fill="#fff" font-size="16.5" font-weight="900" text-anchor="middle">専門開発パートナー</text>
+          <text x="312" y="94" fill="#E5E7FF" font-size="12" text-anchor="middle">新技術・生成AI・次世代開発</text>
+          <text x="312" y="114" fill="#E5E7FF" font-size="11.5" text-anchor="middle">高速プロトタイプ・実装力</text>
+
+          <rect x="14" y="144" width="392" height="68" rx="12" fill="#3D3D95" stroke="#ffffff" stroke-width="2"/>
+          ${SVG_LOGO_HORIZ(32, 160, 1.02)}
+          <text x="282" y="174" fill="#fff" font-size="13" font-weight="900" text-anchor="middle">企画・座組設計・チーム組成</text>
+          <text x="282" y="194" fill="#E5E7FF" font-size="11.5" font-weight="700" text-anchor="middle">パートナー接続・事業化伴走</text>
+
+          <rect x="14" y="226" width="392" height="74" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="26" y="238" width="68" height="22" rx="5" fill="#ffffff"/>
+          <text x="60" y="253" fill="#3D3D95" font-size="11" font-weight="900" text-anchor="middle">STEP 01</text>
+          <text x="106" y="255" fill="#fff" font-size="15.5" font-weight="900">企画・可能性の整理</text>
+          <text x="26" y="282" fill="#E5E7FF" font-size="12.5">事業目的・ターゲット・活用技術を検討し座組を設計</text>
+
+          <rect x="14" y="310" width="392" height="74" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="26" y="322" width="68" height="22" rx="5" fill="#ffffff"/>
+          <text x="60" y="337" fill="#3D3D95" font-size="11" font-weight="900" text-anchor="middle">STEP 02</text>
+          <text x="106" y="339" fill="#fff" font-size="15.5" font-weight="900">チーム組成・実証 (PoC)</text>
+          <text x="26" y="366" fill="#E5E7FF" font-size="12.5">専門開発スタジオと連携し、小さく試して市場価値を検証</text>
+
+          <rect x="14" y="394" width="392" height="80" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="26" y="406" width="68" height="22" rx="5" fill="#ffffff"/>
+          <text x="60" y="421" fill="#3D3D95" font-size="11" font-weight="900" text-anchor="middle">STEP 03</text>
+          <text x="106" y="423" fill="#fff" font-size="15.5" font-weight="900">事業化・収益モデル設計</text>
+          <text x="26" y="450" fill="#E5E7FF" font-size="12.5">提供方法・マネタイズ・展開方針を整え成長事業へ育成</text>
+        </svg>`,
+
+        4: `<svg viewBox="0 0 420 470" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter','Noto Sans JP',sans-serif;">
+          <rect width="420" height="470" rx="12" fill="#23235E"/>
+          <rect x="14" y="14" width="188" height="214" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <circle cx="98" cy="54" r="14" fill="none" stroke="#fff" stroke-width="2.2"/>
+          <circle cx="118" cy="54" r="14" fill="none" stroke="#fff" stroke-width="2.2"/>
+          <text x="28" y="98" fill="#E5E7FF" font-size="11" font-weight="900">01 / M&amp;A</text>
+          <text x="28" y="124" fill="#fff" font-size="17" font-weight="900">M&amp;A・出資支援</text>
+          <line x1="28" y1="138" x2="186" y2="138" stroke="rgba(255,255,255,0.2)"/>
+          <text x="28" y="162" fill="#E5E7FF" font-size="12.5" font-weight="600">売却・買収・資本提携</text>
+          <text x="28" y="184" fill="#E5E7FF" font-size="12.5" font-weight="600">初期検討から実行まで</text>
+          <text x="28" y="206" fill="#E5E7FF" font-size="12.5" font-weight="600">一貫して伴走支援</text>
+
+          <rect x="218" y="14" width="188" height="214" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <polyline points="288,66 302,52 312,58 328,40" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          <polyline points="316,40 328,40 328,52" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="232" y="98" fill="#E5E7FF" font-size="11" font-weight="900">02 / B2B SALES</text>
+          <text x="232" y="124" fill="#fff" font-size="17" font-weight="900">営業代行支援</text>
+          <line x1="232" y1="138" x2="390" y2="138" stroke="rgba(255,255,255,0.2)"/>
+          <text x="232" y="162" fill="#E5E7FF" font-size="12.5" font-weight="600">エンタメ業界向け</text>
+          <text x="232" y="184" fill="#E5E7FF" font-size="12.5" font-weight="600">開発ツール・B2B商材の</text>
+          <text x="232" y="206" fill="#E5E7FF" font-size="12.5" font-weight="600">販路開拓・商談接続</text>
+
+          <rect x="14" y="242" width="188" height="214" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <circle cx="104" cy="274" r="7" fill="none" stroke="#fff" stroke-width="2.2"/>
+          <path d="M90 292 C90 284, 118 284, 118 292" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="28" y="324" fill="#E5E7FF" font-size="11" font-weight="900">03 / RECRUITING</text>
+          <text x="28" y="350" fill="#fff" font-size="17" font-weight="900">業界特化 求人支援</text>
+          <line x1="28" y1="364" x2="186" y2="364" stroke="rgba(255,255,255,0.2)"/>
+          <text x="28" y="388" fill="#E5E7FF" font-size="12.5" font-weight="600">初期掲載コストを抑えて</text>
+          <text x="28" y="410" fill="#E5E7FF" font-size="12.5" font-weight="600">活用できるエンタメ特化</text>
+          <text x="28" y="432" fill="#E5E7FF" font-size="12.5" font-weight="600">採用サービスご紹介</text>
+
+          <rect x="218" y="242" width="188" height="214" rx="12" fill="#2D2D75" stroke="#ffffff" stroke-width="1.8"/>
+          <polygon points="298,264 326,272 298,280" fill="#fff"/>
+          <line x1="298" y1="264" x2="298" y2="294" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="232" y="324" fill="#fff" font-size="11" font-weight="900">04 / EXECUTIVE</text>
+          <text x="232" y="350" fill="#fff" font-size="17" font-weight="900">顧問・戦略支援</text>
+          <line x1="232" y1="364" x2="390" y2="364" stroke="rgba(255,255,255,0.2)"/>
+          <text x="232" y="388" fill="#E5E7FF" font-size="12.5" font-weight="600">経営・事業開発の</text>
+          <text x="232" y="410" fill="#E5E7FF" font-size="12.5" font-weight="600">ハンズオン継続壁打ち</text>
+          <rect x="232" y="422" width="160" height="22" rx="4" fill="#ffffff"/>
+          <text x="312" y="437" fill="#3D3D95" font-size="10.5" font-weight="900" text-anchor="middle">※品質維持のため社数限定</text>
+        </svg>`
+      },
+
+      en: {
+        1: `<svg viewBox="0 0 420 490" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter',sans-serif;">
+          <rect width="420" height="490" rx="12" fill="#23235E"/>
+          <rect x="14" y="14" width="392" height="176" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="26" y="26" width="136" height="24" rx="5" fill="#ffffff"/>
+          <text x="94" y="42" fill="#3D3D95" font-size="10.5" font-weight="900" text-anchor="middle">FOR GAME STUDIOS</text>
+          <text x="172" y="43" fill="#fff" font-size="16" font-weight="900">Global Publisher Access</text>
+          <text x="26" y="74" fill="#fff" font-size="13" font-weight="700">✓ Target NA &amp; KR Publishers &amp; Investors</text>
+          <text x="26" y="100" fill="#fff" font-size="13" font-weight="700">✓ Pitch Deck Review &amp; Local Native Feedback</text>
+          <text x="26" y="126" fill="#fff" font-size="13" font-weight="700">✓ End-to-End Meeting &amp; Deal Closing Support</text>
+          <rect x="26" y="142" width="368" height="36" rx="6" fill="#3D3D95" stroke="#ffffff" stroke-width="1.2"/>
+          <text x="210" y="165" fill="#fff" font-size="13" font-weight="900" text-anchor="middle">Contingency / Performance-Based Model</text>
+
+          <rect x="14" y="204" width="392" height="72" rx="12" fill="#3D3D95" stroke="#ffffff" stroke-width="2"/>
+          ${SVG_LOGO_HORIZ(36, 222, 1.05)}
+          <text x="290" y="236" fill="#fff" font-size="13" font-weight="900" text-anchor="middle">⇅ Connecting JP &amp; Global</text>
+          <text x="290" y="256" fill="#E5E7FF" font-size="11.5" font-weight="700" text-anchor="middle">BizDev Matching Hub</text>
+
+          <rect x="14" y="290" width="392" height="186" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="26" y="302" width="164" height="24" rx="5" fill="#ffffff"/>
+          <text x="108" y="318" fill="#3D3D95" font-size="10.5" font-weight="900" text-anchor="middle">FOR GLOBAL PUBLISHERS</text>
+          <text x="200" y="319" fill="#fff" font-size="16.5" font-weight="900">Full Japan Desk</text>
+          <text x="26" y="350" fill="#fff" font-size="13" font-weight="700">✓ Monthly Japan Market &amp; IP Intelligence</text>
+          <text x="26" y="376" fill="#fff" font-size="13" font-weight="700">✓ Japanese Studio &amp; Available Dev Line Sourcing</text>
+          <text x="26" y="402" fill="#fff" font-size="13" font-weight="700">✓ Bilingual BD Desk &amp; Major Media PR</text>
+          <rect x="26" y="424" width="368" height="38" rx="6" fill="#3D3D95" stroke="#ffffff" stroke-width="1.2"/>
+          <text x="210" y="448" fill="#fff" font-size="13" font-weight="900" text-anchor="middle">Monthly / Multi-Month / Annual Retainer</text>
+        </svg>`,
+
+        2: `<svg viewBox="0 0 420 490" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter',sans-serif;">
+          <rect width="420" height="490" rx="12" fill="#23235E"/>
+          <rect x="14" y="14" width="392" height="142" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="26" y="26" width="58" height="24" rx="5" fill="#ffffff"/>
+          <text x="55" y="42" fill="#3D3D95" font-size="11" font-weight="900" text-anchor="middle">01. SES</text>
+          <text x="94" y="43" fill="#fff" font-size="16.5" font-weight="900">Dev Talent Matching (SES)</text>
+          <text x="26" y="74" fill="#fff" font-size="13" font-weight="700">✓ Flexible Scaling for Mobile &amp; Console Dev</text>
+          <text x="26" y="100" fill="#fff" font-size="13" font-weight="700">✓ Planners, Engineers &amp; Designers on Demand</text>
+          <text x="26" y="126" fill="#E5E7FF" font-size="12" font-weight="600">→ Contingency-based with zero fixed hiring risk</text>
+
+          <rect x="14" y="172" width="392" height="142" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="26" y="184" width="74" height="24" rx="5" fill="#ffffff"/>
+          <text x="63" y="200" fill="#3D3D95" font-size="11" font-weight="900" text-anchor="middle">02. CLOUD</text>
+          <text x="110" y="201" fill="#fff" font-size="16.5" font-weight="900">Cloud &amp; Infra Optimization</text>
+          <text x="26" y="232" fill="#fff" font-size="13" font-weight="700">✓ Free Architecture &amp; Billing Diagnostics</text>
+          <text x="26" y="258" fill="#fff" font-size="13" font-weight="700">✓ Significant Server Cost Reduction</text>
+          <rect x="26" y="274" width="368" height="28" rx="5" fill="#3D3D95" stroke="#ffffff"/>
+          <text x="210" y="292" fill="#fff" font-size="12" font-weight="900" text-anchor="middle">Current Cost ➔ Significantly Optimized!</text>
+
+          <rect x="14" y="330" width="392" height="146" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <rect x="26" y="342" width="60" height="24" rx="5" fill="#ffffff"/>
+          <text x="56" y="358" fill="#3D3D95" font-size="11" font-weight="900" text-anchor="middle">03. PAY</text>
+          <text x="96" y="359" fill="#fff" font-size="16.5" font-weight="900">Out-of-App Payments</text>
+          <text x="26" y="390" fill="#fff" font-size="13" font-weight="700">✓ Curated Low-Fee External Payment Providers</text>
+          <text x="26" y="416" fill="#fff" font-size="13" font-weight="700">✓ Web Shop Setup to Boost Operating Margins</text>
+          <rect x="26" y="432" width="368" height="30" rx="5" fill="#3D3D95" stroke="#ffffff"/>
+          <text x="210" y="451" fill="#fff" font-size="12" font-weight="900" text-anchor="middle">Implementation Incentives Available</text>
+        </svg>`,
+
+        3: `<svg viewBox="0 0 420 490" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter',sans-serif;">
+          <rect width="420" height="490" rx="12" fill="#23235E"/>
+          <rect x="14" y="14" width="188" height="118" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)"/>
+          <text x="108" y="42" fill="#E5E7FF" font-size="10.5" font-weight="800" text-anchor="middle">CLIENT / IP HOLDER</text>
+          <text x="108" y="68" fill="#fff" font-size="15.5" font-weight="900" text-anchor="middle">Enterprises &amp; IPs</text>
+          <text x="108" y="94" fill="#E5E7FF" font-size="11.5" text-anchor="middle">Concepts &amp; IP Assets</text>
+          <text x="108" y="114" fill="#E5E7FF" font-size="11" text-anchor="middle">New Market Expansion</text>
+
+          <rect x="218" y="14" width="188" height="118" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.28)"/>
+          <text x="312" y="42" fill="#E5E7FF" font-size="10.5" font-weight="800" text-anchor="middle">DEV STUDIO</text>
+          <text x="312" y="68" fill="#fff" font-size="15.5" font-weight="900" text-anchor="middle">Specialized Studios</text>
+          <text x="312" y="94" fill="#E5E7FF" font-size="11.5" text-anchor="middle">Emerging Tech &amp; AI</text>
+          <text x="312" y="114" fill="#E5E7FF" font-size="11" text-anchor="middle">Rapid Prototyping</text>
+
+          <rect x="14" y="144" width="392" height="68" rx="12" fill="#3D3D95" stroke="#ffffff" stroke-width="2"/>
+          ${SVG_LOGO_HORIZ(32, 160, 1.02)}
+          <text x="282" y="174" fill="#fff" font-size="13" font-weight="900" text-anchor="middle">Concept &amp; Deal Structuring</text>
+          <text x="282" y="194" fill="#E5E7FF" font-size="11" font-weight="700" text-anchor="middle">Partner Matching &amp; Execution</text>
+
+          <rect x="14" y="226" width="392" height="74" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="26" y="238" width="68" height="22" rx="5" fill="#ffffff"/>
+          <text x="60" y="253" fill="#3D3D95" font-size="11" font-weight="900" text-anchor="middle">STEP 01</text>
+          <text x="106" y="255" fill="#fff" font-size="15.5" font-weight="900">Concept &amp; Feasibility</text>
+          <text x="26" y="282" fill="#E5E7FF" font-size="12">Define target audience, tech stack &amp; deal structure</text>
+
+          <rect x="14" y="310" width="392" height="74" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="26" y="322" width="68" height="22" rx="5" fill="#ffffff"/>
+          <text x="60" y="337" fill="#3D3D95" font-size="11" font-weight="900" text-anchor="middle">STEP 02</text>
+          <text x="106" y="339" fill="#fff" font-size="15.5" font-weight="900">Team Formation &amp; PoC</text>
+          <text x="26" y="366" fill="#E5E7FF" font-size="12">Build agile teams with studios to validate value</text>
+
+          <rect x="14" y="394" width="392" height="80" rx="10" fill="#2D2D75" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="26" y="406" width="68" height="22" rx="5" fill="#ffffff"/>
+          <text x="60" y="421" fill="#3D3D95" font-size="11" font-weight="900" text-anchor="middle">STEP 03</text>
+          <text x="106" y="423" fill="#fff" font-size="15.5" font-weight="900">Commercialization</text>
+          <text x="26" y="450" fill="#E5E7FF" font-size="12">Establish monetization models and scale business</text>
+        </svg>`,
+
+        4: `<svg viewBox="0 0 420 470" xmlns="http://www.w3.org/2000/svg" style="font-family:'Inter',sans-serif;">
+          <rect width="420" height="470" rx="12" fill="#23235E"/>
+          <rect x="14" y="14" width="188" height="214" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <circle cx="98" cy="54" r="14" fill="none" stroke="#fff" stroke-width="2.2"/>
+          <circle cx="118" cy="54" r="14" fill="none" stroke="#fff" stroke-width="2.2"/>
+          <text x="28" y="98" fill="#E5E7FF" font-size="10.5" font-weight="900">01 / M&amp;A</text>
+          <text x="28" y="124" fill="#fff" font-size="16" font-weight="900">M&amp;A &amp; Investment</text>
+          <line x1="28" y1="138" x2="186" y2="138" stroke="rgba(255,255,255,0.2)"/>
+          <text x="28" y="162" fill="#E5E7FF" font-size="12" font-weight="600">End-to-end support for</text>
+          <text x="28" y="184" fill="#E5E7FF" font-size="12" font-weight="600">M&amp;A, divestitures, and</text>
+          <text x="28" y="206" fill="#E5E7FF" font-size="12" font-weight="600">capital alliances</text>
+
+          <rect x="218" y="14" width="188" height="214" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <polyline points="288,66 302,52 312,58 328,40" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          <polyline points="316,40 328,40 328,52" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="232" y="98" fill="#E5E7FF" font-size="10.5" font-weight="900">02 / B2B SALES</text>
+          <text x="232" y="124" fill="#fff" font-size="16" font-weight="900">B2B Sales Agency</text>
+          <line x1="232" y1="138" x2="390" y2="138" stroke="rgba(255,255,255,0.2)"/>
+          <text x="232" y="162" fill="#E5E7FF" font-size="12" font-weight="600">Outbound sales &amp; BD</text>
+          <text x="232" y="184" fill="#E5E7FF" font-size="12" font-weight="600">for gaming tools and</text>
+          <text x="232" y="206" fill="#E5E7FF" font-size="12" font-weight="600">B2B solutions</text>
+
+          <rect x="14" y="242" width="188" height="214" rx="12" fill="#2D2D75" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <circle cx="104" cy="274" r="7" fill="none" stroke="#fff" stroke-width="2.2"/>
+          <path d="M90 292 C90 284, 118 284, 118 292" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="28" y="324" fill="#E5E7FF" font-size="10.5" font-weight="900">03 / RECRUITING</text>
+          <text x="28" y="350" fill="#fff" font-size="16" font-weight="900">Industry Recruiting</text>
+          <line x1="28" y1="364" x2="186" y2="364" stroke="rgba(255,255,255,0.2)"/>
+          <text x="28" y="388" fill="#E5E7FF" font-size="12" font-weight="600">Cost-effective hiring</text>
+          <text x="28" y="410" fill="#E5E7FF" font-size="12" font-weight="600">platforms specialized</text>
+          <text x="28" y="432" fill="#E5E7FF" font-size="12" font-weight="600">for entertainment</text>
+
+          <rect x="218" y="242" width="188" height="214" rx="12" fill="#2D2D75" stroke="#ffffff" stroke-width="1.8"/>
+          <polygon points="298,264 326,272 298,280" fill="#fff"/>
+          <line x1="298" y1="264" x2="298" y2="294" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="232" y="324" fill="#fff" font-size="10.5" font-weight="900">04 / EXECUTIVE</text>
+          <text x="232" y="350" fill="#fff" font-size="16" font-weight="900">Executive Advisory</text>
+          <line x1="232" y1="364" x2="390" y2="364" stroke="rgba(255,255,255,0.2)"/>
+          <text x="232" y="388" fill="#E5E7FF" font-size="12" font-weight="600">Strategic consulting</text>
+          <text x="232" y="410" fill="#E5E7FF" font-size="12" font-weight="600">&amp; hands-on BizDev</text>
+          <rect x="232" y="422" width="160" height="22" rx="4" fill="#ffffff"/>
+          <text x="312" y="437" fill="#3D3D95" font-size="10" font-weight="900" text-anchor="middle">*Limited Availability</text>
+        </svg>`
+      }
+    };
+
+    const config = {
+      works: [ { key: 1 }, { key: 2 }, { key: 3 }, { key: 4 } ],
+      locales: {
+        ja: {
+          heroTitle: "FROM NULL<br>TO NEXT BUSINESS.",
+          heroSub: "Nullから、次の事業をつくる。｜Null Upはゲーム業界の外部Business Development Companyです。",
+          lead: "<span class='lead-head'>Null（まだ何もないところ）から、<br>Up（事業をつくる）ための支援を。</span><span class='lead-sub'>Null Upは、構想、IP、技術、人、そして国内外の人脈をつなぎ、次の商談・提携・売上機会へと進化させます。国内外の案件開拓、開発・決済の収益最適化、新しい技術を活用した新規事業共創まで一気通貫で伴走します。</span>",
+          manifestoTitle: "01 / Vision",
+          worksTitle: "02 / Services",
+          profileTitle: "03 / Company",
+          contactTitle: "04 / Contact",
+          coName: "合同会社Null Up（Null Up LLC）",
+          coEst: "2023年7月12日",
+          coCap: "100万円",
+          coRep: "<strong>齋藤 隼也 / Shunya Saito</strong>（Game & Entertainment Business Executive）<ul class='career-list'><li>・<strong>合同会社Null Up 代表</strong>（Named by ゲームプロデューサー 岡本吉起）</li><li>・<strong>2019 - 2023：</strong>日本マイクロソフト株式会社（Game & Entertainment Industry Executive）</li><li>・<strong>2010 - 2019：</strong>株式会社コロプラ（Corporate Planning & Platform Head）</li><li>・<strong>2007 - 2010：</strong>KLab株式会社（Alliance Lead）</li></ul>",
+          business: "ゲーム・エンタメ企業支援 / 国内外BizDev・市場開拓 / 開発・インフラ・決済の収益最適化 / 新規事業共創（新技術・新市場開拓） / 営業代行・M&A支援",
+          modalHint: "← → で切替 / ESC で閉じる",
+          cta: "詳細を見る",
+          workText: {
+            1: {
+              num: "Service 01 / Business Development",
+              title: "国内外BizDev・市場開拓",
+              summary: "国内外の開発会社・パブリッシャーをつなぎ、パートナー探索からピッチ・商談・成約まで伴走。",
+              badges: ["国内Dev向け：完全成果報酬型プラン", "海外Pub向け：Full Japan Desk（日本BD窓口）"],
+              desc: "具体的な対象候補リストや契約条件につきましては、お問い合わせフォームより個別にご案内いたします。"
+            },
+            2: {
+              num: "Service 02 / Operational Excellence",
+              title: "リソース・収益最適化",
+              summary: "開発人材（SES）・クラウドインフラ・アプリ外決済の3方向からコスト削減と利益率向上を実現。",
+              badges: ["外部決済導入（特別導入支援金機会）", "クラウド構成の無料診断・大幅削減", "開発人材SES（成果報酬型）"],
+              desc: "現状ヒアリング・クラウド診断・各決済サービスの手数料比較シミュレーションは無料で承っております。"
+            },
+            3: {
+              num: "Service 03 / New Business Co-Creation",
+              title: "新規事業共創｜新しい技術で新しい市場開拓",
+              summary: "新しい技術に強い専門開発パートナーと連携し、企業・IPホルダーの構想を次の成長事業へと育てる。",
+              badges: ["企画・座組設計", "専門開発スタジオとのチーム組成・PoC", "収益モデル設計"],
+              desc: "案件規模・期間に応じ、固定報酬・月額リテイナー・レベニューシェア等を柔軟に組み合わせて設計します。"
+            },
+            4: {
+              num: "Service 04 / Other Advisory",
+              title: "その他のご相談｜M&A・営業代行・求人・顧問支援",
+              summary: "M&A・出資支援、業界向けソリューション営業代行、業界特化型求人支援、経営・事業戦略の顧問伴走。",
+              badges: ["M&A・出資支援", "ソリューション営業代行", "業界特化型 求人支援", "顧問・事業戦略支援（社数限定）"],
+              desc: "初期検討フェーズからの壁打ちやスポットでのご相談も、下部のお問い合わせフォームより承っております。"
+            }
+          },
+          contactLead: "まずは、次につくりたい事業の種をご相談ください。以下のフォームよりお気軽にお問い合わせいただけます。",
+          lblCompany: "貴社名・ご所属",
+          lblOpt: "任意",
+          lblName: "お名前",
+          lblEmail: "メールアドレス",
+          lblPhone: "お電話番号",
+          lblCat: "ご相談項目",
+          lblMsg: "お問い合わせ内容",
+          lblReq: "必須",
+          phCompany: "株式会社〇〇",
+          phName: "山田 太郎",
+          phEmail: "your@email.com",
+          phPhone: "03-0000-0000 / 090-0000-0000",
+          phMsg: "ご相談の概要やご希望のミーティング時期などをご記入ください。",
+          categories: [
+            { val: "", text: "選択してください" },
+            { val: "Global Publisher Access (国内Dev向け)", text: "国内デベロッパー向け：海外Publisher開拓・資金獲得について" },
+            { val: "Full Japan Desk (海外Pub向け)", text: "海外パブリッシャー向け：Full Japan Deskについて" },
+            { val: "Optimization (決済・インフラ・SES)", text: "リソース・収益最適化（外部決済 / クラウド / SES人材）" },
+            { val: "Co-Creation (新規事業共創)", text: "新規事業共創（新しい技術での市場開拓）について" },
+            { val: "M&A / Sales / Recruiting / Advisory", text: "その他のご相談（M&A・営業代行・求人支援・顧問相談）" }
+          ],
+          lblPrivacy: "個人情報の取り扱いについて（プライバシーポリシー）",
+          privacyHTML: `
+            <p><strong>合同会社Null Up プライバシーポリシー（個人情報保護方針）</strong></p>
+            <p>合同会社Null Up（以下「当社」といいます）は、本ウェブサイトのお問い合わせフォーム等を通じてご提供いただくお客様の個人情報の重要性を深く認識し、個人情報の保護に関する法律（個人情報保護法）および関連法令を遵守するとともに、以下のとおりプライバシーポリシーを定め、適切な管理・保護に努めます。</p>
+            <p><strong>第1条（個人情報の取得および利用目的）</strong><br>当社は、お客様からご提供いただいた個人情報（貴社名、氏名、メールアドレス、電話番号、お問い合わせ内容等）を、以下の目的の範囲内でのみ利用いたします。<br>・お問い合わせやご相談に対する回答、資料送付、および連絡のため<br>・当社の各事業支援サービス（BizDev支援、最適化支援、新規事業共創、M&A・顧問支援等）のご案内およびご提案のため<br>・商談・ミーティングの調整および契約手続きの遂行のため</p>
+            <p><strong>第2条（個人情報の第三者提供の制限）</strong><br>当社は、次の場合を除き、あらかじめご本人の同意を得ることなく、個人情報を第三者に開示または提供することはありません。<br>・法令に基づく場合<br>・人の生命、身体または財産の保護のために必要がある場合であって、本人の同意を得ることが困難であるとき<br>・お客様のご要望に基づき、守秘義務契約を締結した提携パートナー企業等とのマッチング・ご紹介を行う場合</p>
+            <p><strong>第3条（個人情報の安全管理措置）</strong><br>当社は、お預かりした個人情報の漏洩、滅失、毀損、および不正アクセス等を防止するため、必要かつ適切な安全管理措置を講じます。</p>
+            <p><strong>第4条（個人情報の開示・訂正・利用停止・削除等のご請求）</strong><br>お客様ご本人から、自己の個人情報について開示、訂正、追加、削除、または利用停止等のご請求があった場合には、ご本人であることを確認の上、法令に従い速やかに対応いたします。</p>
+            <p><strong>第5条（プライバシーポリシーの変更）</strong><br>当社は、法令の改正や事業内容の変更等に応じて、本ポリシーの内容を適宜見直し、改善に努めます。</p>
+            <p><strong>第6条（お問い合わせ窓口）</strong><br>本ポリシーおよび個人情報の取り扱いに関するお問い合わせは、本フォームまたは当社窓口（事業者名：合同会社Null Up ／ 代表者：齋藤 隼也）までご連絡ください。</p>
+          `,
+          lblAgree: "プライバシーポリシーに同意する",
+          submitBtn: "上記に同意して送信する",
+          sendingTxt: "送信中...",
+          successMsg: "お問い合わせを受け付けました。ご連絡ありがとうございます！"
+        },
+        en: {
+          heroTitle: "FROM NULL<br>TO NEXT BUSINESS.",
+          heroSub: "Null Up — External Business Development Company for the Game & Entertainment Industry.",
+          lead: "<span class='lead-head'>From Null (Zero) to Up (Building the Next Business).</span><span class='lead-sub'>Null Up connects concepts, IPs, technologies, talent, and global networks to evolve your ideas into concrete deals, partnerships, and revenue opportunities—spanning global BizDev, operational optimization, and new market co-creation.</span>",
+          manifestoTitle: "01 / Vision",
+          worksTitle: "02 / Services",
+          profileTitle: "03 / Company",
+          contactTitle: "04 / Contact",
+          coName: "Null Up LLC",
+          coEst: "July 12, 2023",
+          coCap: "1,000,000 JPY",
+          coRep: "<strong>Shunya Saito</strong> (Game & Entertainment Business Executive)<ul class='career-list'><li>・<strong>Founder & CEO, Null Up LLC</strong> (Named by Game Producer Yoshiki Okamoto)</li><li>・<strong>2019 - 2023:</strong> Microsoft Japan (Game & Entertainment Industry Executive)</li><li>・<strong>2010 - 2019:</strong> COLOPL, Inc. (Corporate Planning & Platform Head)</li><li>・<strong>2007 - 2010:</strong> KLab Inc. (Alliance Lead)</li></ul>",
+          business: "Game & Entertainment BizDev / Global Market Entry / Cloud, Payment & Talent Optimization / New Market Co-Creation / M&A & Advisory",
+          modalHint: "← → to switch / ESC to close",
+          cta: "Details",
+          workText: {
+            1: {
+              num: "Service 01 / Business Development",
+              title: "Global BizDev & Full Japan Desk",
+              summary: "Connecting Japanese studios and global publishers—from partner sourcing and pitch support to deal closing.",
+              badges: ["For JP Studios: Performance-Based Model", "For Global Publishers: Full Japan Desk"],
+              desc: "Contact us via the form below for tailored publisher/studio lists and retainer details."
+            },
+            2: {
+              num: "Service 02 / Operational Excellence",
+              title: "Resource & Profit Optimization",
+              summary: "Maximizing profitability through out-of-app payments, cloud cost reduction, and SES talent matching.",
+              badges: ["Out-of-App Payment Solutions", "Cloud Cost Optimization", "Dev Talent (SES)"],
+              desc: "Free cloud cost diagnostics and external payment fee simulations are available upon request."
+            },
+            3: {
+              num: "Service 03 / New Business Co-Creation",
+              title: "New Business Co-Creation | New Tech, New Markets",
+              summary: "Pioneering new markets with emerging technologies alongside specialized development studios.",
+              badges: ["Concept & Deal Structuring", "Team Formation & PoC", "Monetization Design"],
+              desc: "Flexible engagement models combining fixed fees, monthly retainers, or revenue sharing."
+            },
+            4: {
+              num: "Service 04 / Other Advisory",
+              title: "M&A, B2B Sales, Recruiting & Executive Advisory",
+              summary: "Comprehensive advisory services supporting corporate growth, M&A, B2B sales, and executive strategy.",
+              badges: ["M&A Advisory", "B2B Sales Agency", "Industry Recruiting", "Executive Advisory"],
+              desc: "Reach out via our contact form for initial consultations on M&A, B2B sales, or executive advisory."
+            }
+          },
+          contactLead: "Tell us about the seed of your next business. Please feel free to reach out via the form below.",
+          lblCompany: "Company / Organization",
+          lblOpt: "Optional",
+          lblName: "Your Name",
+          lblEmail: "Email Address",
+          lblPhone: "Phone Number",
+          lblCat: "Inquiry Category",
+          lblMsg: "Message",
+          lblReq: "Required",
+          phCompany: "Your Company Inc.",
+          phName: "John Doe",
+          phEmail: "your@email.com",
+          phPhone: "+1-000-000-0000",
+          phMsg: "Please describe your project, inquiry, or preferred meeting schedule.",
+          categories: [
+            { val: "", text: "Please select a category" },
+            { val: "Full Japan Desk (For Global Publishers)", text: "For Global Publishers: Full Japan Desk Inquiry" },
+            { val: "Global Publisher Access (For JP Studios)", text: "For Game Studios: Global Publisher / Funding Access" },
+            { val: "Optimization (Payment / Cloud / Talent)", text: "Cost & Profit Optimization (Payment / Cloud / SES)" },
+            { val: "Co-Creation (New Tech & Market)", text: "New Business Co-Creation Inquiry" },
+            { val: "M&A / B2B Sales / Recruiting / Advisory", text: "M&A / B2B Sales / Recruiting / Executive Advisory" }
+          ],
+          lblPrivacy: "Privacy Policy",
+          privacyHTML: `
+            <p><strong>Null Up LLC Privacy Policy</strong></p>
+            <p>Null Up LLC ("we", "our", or "us") respects your privacy and is committed to protecting the personal information you provide through this inquiry form in accordance with applicable data protection laws.</p>
+            <p><strong>1. Purpose of Collection and Use</strong><br>Personal information provided (company name, name, email address, phone number, and inquiry details) will be used solely for:<br>・Responding to your inquiries and scheduling business meetings<br>・Providing proposals and information regarding our BizDev, optimization, co-creation, and advisory services</p>
+            <p><strong>2. Third-Party Disclosure</strong><br>We will not disclose or provide your personal information to any third party without your prior consent, except as required by law.</p>
+            <p><strong>3. Security Measures</strong><br>We implement appropriate security measures to prevent unauthorized access, leakage, loss, or alteration of personal information.</p>
+            <p><strong>4. Contact Information</strong><br>For requests regarding disclosure, correction, or deletion of your personal data, please contact Null Up LLC (Representative: Shunya Saito) via this form.</p>
+          `,
+          lblAgree: "I agree to the Privacy Policy",
+          submitBtn: "Agree & Send Message",
+          sendingTxt: "Sending...",
+          successMsg: "Thank you! Your inquiry has been received."
+        }
+      }
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const setHTML = (id, html) => { const el = $(id); if (el) el.innerHTML = html; };
+    const setText = (id, t) => { const el = $(id); if (el) el.textContent = t; };
 
     let currentLang = "ja";
     let currentWorkIndex = 0;
+    let loaderHidden = false;
 
-    function hideLoader(){
+    function hideLoader() {
+      if (loaderHidden) return;
+      loaderHidden = true;
       const loader = $("loader");
-      if(!loader) return;
+      document.body.classList.add("loaded");
+      if (!loader) return;
       loader.classList.add("hide");
-      setTimeout(()=>{ loader.style.display="none"; }, 1200);
+      setTimeout(() => { loader.style.display = "none"; }, 900);
     }
 
-    function getPack(){
+    function getPack() {
       return config.locales[currentLang] || config.locales.ja;
     }
 
-    function renderModalByIndex(idx){
+    function renderModalByIndex(idx) {
       const pack = getPack();
       const work = config.works[idx];
       const info = pack.workText[work.key];
+      const isMobile = window.matchMedia("(max-width: 900px)").matches;
+      const svgSource = isMobile ? MODAL_SVGS_MOBILE : MODAL_SVGS_PC;
+      const svgMap = svgSource[currentLang] || svgSource.ja;
 
       $("modalTitle").textContent = info.title;
+      $("modalSvgContainer").innerHTML = svgMap[work.key] || "";
       $("modalDesc").textContent = info.desc;
       $("modalHint").textContent = pack.modalHint;
-
-      const img = $("modalImg");
-      img.alt = info.title;
-      img.src = work.img;
     }
 
-    function openModal(index){
+    function openModal(index) {
       currentWorkIndex = index;
       renderModalByIndex(currentWorkIndex);
       const modal = $("modal");
-      modal.setAttribute("aria-hidden","false");
+      modal.setAttribute("aria-hidden", "false");
       document.body.style.overflow = "hidden";
     }
 
-    function closeModal(){
+    function closeModal() {
       const modal = $("modal");
-      modal.setAttribute("aria-hidden","true");
+      modal.setAttribute("aria-hidden", "true");
       document.body.style.overflow = "";
     }
 
-    function nextWork(){
+    function nextWork() {
       currentWorkIndex = (currentWorkIndex + 1) % config.works.length;
       renderModalByIndex(currentWorkIndex);
     }
 
-    function prevWork(){
+    function prevWork() {
       currentWorkIndex = (currentWorkIndex - 1 + config.works.length) % config.works.length;
       renderModalByIndex(currentWorkIndex);
     }
 
-    function wireModalEvents(){
+    function wireModalEvents() {
       const modal = $("modal");
+      if (!modal) return;
       $("modalClose").addEventListener("click", closeModal);
-      $("modalNext").addEventListener("click", nextWork);
-      $("modalPrev").addEventListener("click", prevWork);
       $("modalNextTop").addEventListener("click", nextWork);
       $("modalPrevTop").addEventListener("click", prevWork);
 
-      modal.addEventListener("click", (e)=>{
-        if(e.target === modal) closeModal();
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) closeModal();
       });
 
-      document.addEventListener("keydown", (e)=>{
+      document.addEventListener("keydown", (e) => {
         const isOpen = modal.getAttribute("aria-hidden") === "false";
-        if(!isOpen) return;
-        if(e.key === "Escape") closeModal();
-        if(e.key === "ArrowRight") nextWork();
-        if(e.key === "ArrowLeft") prevWork();
+        if (!isOpen) return;
+        if (e.key === "Escape") closeModal();
+        if (e.key === "ArrowRight") nextWork();
+        if (e.key === "ArrowLeft") prevWork();
+      });
+
+      window.addEventListener("resize", () => {
+        if (modal.getAttribute("aria-hidden") === "false") {
+          renderModalByIndex(currentWorkIndex);
+        }
       });
     }
 
-    function buildWorks(){
+    function buildWorks() {
       const pack = getPack();
       const cont = $("works-container");
+      if (!cont) return;
       cont.innerHTML = "";
 
-      config.works.forEach((w, idx)=>{
+      config.works.forEach((w, idx) => {
         const info = pack.workText[w.key];
         const item = document.createElement("div");
         item.className = "work-item";
-        item.setAttribute("role","button");
-        item.setAttribute("tabindex","0");
-        item.setAttribute("aria-label", `${info.title} open`);
+        item.setAttribute("role", "button");
+        item.setAttribute("tabindex", "0");
+
+        const badgesHtml = (info.badges || []).map(b => `<span class="work-badge">${b}</span>`).join("");
 
         item.innerHTML = `
-          <h3 class="work-title">${info.title}</h3>
+          <div class="work-left">
+            <div class="work-icon" aria-hidden="true">${SERVICE_ICONS[w.key]}</div>
+            <div class="work-info">
+              <span class="work-num">${info.num}</span>
+              <h3 class="work-title">${info.title}</h3>
+              <p class="work-summary">${info.summary}</p>
+              <div class="work-badges">${badgesHtml}</div>
+            </div>
+          </div>
           <span class="work-cta">${pack.cta} →</span>
         `;
 
-        item.addEventListener("click", ()=>openModal(idx));
-        item.addEventListener("keydown", (e)=>{
-          if(e.key === "Enter" || e.key === " "){
+        item.addEventListener("click", () => openModal(idx));
+        item.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
             e.preventDefault();
             openModal(idx);
           }
@@ -674,65 +2174,164 @@
       });
     }
 
-    function applyLang(lang, source="auto"){
+    function applyLang(lang, source="auto") {
       const normalized = (lang === "en") ? "en" : "ja";
       currentLang = normalized;
       document.documentElement.lang = currentLang;
 
       const pack = getPack();
-      $("hero-title").innerHTML = pack.heroTitle;
+      setHTML("hero-title", pack.heroTitle);
+      setText("hero-sub", pack.heroSub);
       setHTML("main-lead", pack.lead);
 
       setText("sec1-title", pack.manifestoTitle);
       setText("sec2-title", pack.worksTitle);
       setText("sec3-title", pack.profileTitle);
-      setText("footer-title", pack.footerTitle);
+      setText("sec4-title", pack.contactTitle);
+
+      setText("co-name", pack.coName);
+      setText("co-est", pack.coEst);
+      setText("co-cap", pack.coCap);
+      setHTML("co-rep", pack.coRep);
       setText("co-business", pack.business);
 
-      buildWorks();
+      setText("contact-lead", pack.contactLead);
+      setText("lbl-company", pack.lblCompany);
+      setText("lbl-opt1", pack.lblOpt);
+      setText("lbl-name", pack.lblName);
+      setText("lbl-email", pack.lblEmail);
+      setText("lbl-phone", pack.lblPhone);
+      setText("lbl-cat", pack.lblCat);
+      setText("lbl-msg", pack.lblMsg);
+      setText("lbl-req0", pack.lblReq);
+      setText("lbl-req1", pack.lblReq);
+      setText("lbl-req2", pack.lblReq);
+      setText("lbl-req3", pack.lblReq);
+      setText("lbl-req4", pack.lblReq);
+      setText("lbl-privacy", pack.lblPrivacy);
+      setHTML("privacy-content", pack.privacyHTML);
+      setText("lbl-agree", pack.lblAgree);
+      setText("submit-btn", pack.submitBtn);
 
-      setText("footer-copy", pack.footerCopy);
-      setText("year", "2023");
+      if ($("f-company")) $("f-company").placeholder = pack.phCompany;
+      if ($("f-name")) $("f-name").placeholder = pack.phName;
+      if ($("f-email")) $("f-email").placeholder = pack.phEmail;
+      if ($("f-phone")) $("f-phone").placeholder = pack.phPhone;
+      if ($("f-message")) $("f-message").placeholder = pack.phMsg;
+
+      const sel = $("f-category");
+      if (sel) {
+        sel.innerHTML = "";
+        pack.categories.forEach(c => {
+          const opt = document.createElement("option");
+          opt.value = c.val;
+          opt.textContent = c.text;
+          sel.appendChild(opt);
+        });
+      }
+
+      buildWorks();
+      setText("year", new Date().getFullYear());
 
       const jaBtn = $("lang-ja"), enBtn = $("lang-en");
-      jaBtn.setAttribute("aria-pressed", currentLang==="ja" ? "true" : "false");
-      enBtn.setAttribute("aria-pressed", currentLang==="en" ? "true" : "false");
+      if (jaBtn) jaBtn.setAttribute("aria-pressed", currentLang === "ja" ? "true" : "false");
+      if (enBtn) enBtn.setAttribute("aria-pressed", currentLang === "en" ? "true" : "false");
 
-      if(source==="user"){
-        try{ localStorage.setItem("axis_lang", currentLang); }catch(e){}
+      if (source === "user") {
+        try { localStorage.setItem("axis_lang", currentLang); } catch(e) {}
       }
 
       const modal = $("modal");
-      if(modal.getAttribute("aria-hidden")==="false"){
+      if (modal && modal.getAttribute("aria-hidden") === "false") {
         renderModalByIndex(currentWorkIndex);
       }
     }
 
-    document.addEventListener("DOMContentLoaded", ()=>{
-      setTimeout(hideLoader, 850);
+    function initSite() {
+      const loader = $("loader");
+      if (loader) {
+        loader.addEventListener("click", hideLoader);
+      }
 
-      $("lang-ja").addEventListener("click", ()=>applyLang("ja","user"));
-      $("lang-en").addEventListener("click", ()=>applyLang("en","user"));
+      // 1.75秒後に自動でスプラッシュ画面を上げてヒーローアニメを開始
+      setTimeout(hideLoader, 1750);
 
-      let initial="ja";
-      try{
+      const jaBtn = $("lang-ja"), enBtn = $("lang-en");
+      if (jaBtn) jaBtn.addEventListener("click", () => applyLang("ja", "user"));
+      if (enBtn) enBtn.addEventListener("click", () => applyLang("en", "user"));
+
+      let initial = "ja";
+      try {
         const saved = localStorage.getItem("axis_lang");
-        if(saved==="ja" || saved==="en") initial=saved;
-      }catch(e){}
-      applyLang(initial,"auto");
-
-      const links = $("footer-links");
-      links.innerHTML = "";
-      config.links.forEach(l=>{
-        const a=document.createElement("a");
-        a.href=l.url;
-        a.textContent=l.label;
-        links.appendChild(a);
-      });
+        if (saved === "ja" || saved === "en") initial = saved;
+      } catch(e) {}
+      applyLang(initial, "auto");
 
       wireModalEvents();
-    });
+
+      const agreeChk = $("privacy-agree");
+      const submitBtn = $("submit-btn");
+      if (agreeChk && submitBtn) {
+        agreeChk.addEventListener("change", () => {
+          submitBtn.disabled = !agreeChk.checked;
+        });
+      }
+
+      const form = $("contactForm");
+      if (form) {
+        form.addEventListener("submit", async (e) => {
+          const accessKey = form.querySelector('input[name="access_key"]').value;
+          const pack = getPack();
+
+          if (!accessKey || accessKey === "YOUR_ACCESS_KEY_HERE") {
+            e.preventDefault();
+            const comp = $("f-company").value;
+            const name = $("f-name").value;
+            const email = $("f-email").value;
+            const phone = $("f-phone").value || "-";
+            const cat = $("f-category").value;
+            const msg = $("f-message").value;
+            const subject = encodeURIComponent(`[Null Up Inquiry] ${cat} (${comp} / ${name})`);
+            const body = encodeURIComponent(
+              `■ Company: ${comp}\n■ Name: ${name}\n■ Email: ${email}\n■ Phone: ${phone}\n■ Category: ${cat}\n\n[Message]\n${msg}\n\n*Agreed to Privacy Policy`
+            );
+            window.location.href = `mailto:shunya.s@null-up.com?subject=${subject}&body=${body}`;
+            return;
+          }
+
+          e.preventDefault();
+          submitBtn.disabled = true;
+          submitBtn.textContent = pack.sendingTxt;
+
+          try {
+            const formData = new FormData(form);
+            const res = await fetch("https://api.web3forms.com/submit", {
+              method: "POST",
+              body: formData
+            });
+            if (res.ok) {
+              const st = $("form-status");
+              st.style.display = "block";
+              st.textContent = pack.successMsg;
+              form.reset();
+              agreeChk.checked = false;
+            }
+          } catch(err) {
+            alert("Error sending message. Please try again.");
+          } finally {
+            submitBtn.textContent = pack.submitBtn;
+            submitBtn.disabled = !agreeChk.checked;
+          }
+        });
+      }
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initSite);
+    } else {
+      initSite();
+    }
+    window.addEventListener("load", () => setTimeout(hideLoader, 1850));
   </script>
 </body>
 </html>
-
