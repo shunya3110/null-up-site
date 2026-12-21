@@ -1039,7 +1039,8 @@
       }
 
       .big-lead { padding: 1.5rem 1.25rem; gap: .55rem; }
-      .big-lead .lead-head { font-size: 1.28rem; line-height: 1.32; }
+      .big-lead .lead-head { font-size: clamp(0.84rem, 4.25vw, 1.28rem); line-height: 1.32; }
+      html[lang="ja"] .big-lead .lead-head { letter-spacing: -0.04em; white-space: nowrap; }
       .big-lead .lead-sub { font-size: .88rem; line-height: 1.55; }
 
       .work-item {
